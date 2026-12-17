@@ -1,6 +1,6 @@
 # Linear System Solver – Advanced VLSI Design
 
-Coursework for **ELEC 522 Advanced VLSI Design** (Rice University, Fall 2026) by Seunghwan Shin.
+Coursework for **ELEC 522 Advanced VLSI Design** (Rice University, Fall 2026) .
 
 The six projects build on each other. The early projects cover hardware design flows and systolic
 arrays. The later ones build CORDIC and QR-decomposition accelerators, and the final project
