@@ -1,0 +1,14 @@
+Performance= 332.2259 Mops/s, Time= 0.1926 msec, Size= 64000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 25, Total Threads= 25000
+
+Vector length is 64000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {63999,64000} + {639990,640000} = {0,0}
+
+
+Performance= 388.4250 Mops/s, Time= 0.1648 msec, Size= 64000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 64, Total Threads= 64000
+
+Vector length is 64000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {63999,64000} + {639990,640000} = {703989,704000}

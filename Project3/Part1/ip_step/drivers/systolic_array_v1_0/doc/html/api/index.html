@@ -1,0 +1,401 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+   "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+<head>
+<style type="text/css">
+body {margin-top:6.35em; 
+      margin-left:6.35em; 
+      width:62.5em;
+      text-align:justify;
+      font-size:1em; 
+      font-family:"Arial", Serif;
+      color:#000000;}
+
+h1 {font-size:1.125em;
+    font-family:"Arial", Sans-serif;
+    color:#943634;}
+
+p {font-size:inherit;
+   width:62.5em;
+   font-family:inherit;
+   color:inherit;}
+
+ul {font-size:inherit;
+    width:62.5em;
+    font-family:inherit;
+    color:inherit;}
+
+li {width:46.15em;}
+
+.image {position: relative;
+        width: 100%;}
+
+table {border-collapse:collapse;
+       border-spacing:0;
+       caption-side:bottom;
+       border-style:solid;
+       border-width:thin;
+       font-size:1em;
+       width:62.5em;
+       font-family:inherit;
+       color:inherit;}
+
+.title_table {border-collapse:collapse;
+       border-spacing:0;
+       caption-side:bottom;
+       font-size:1em;
+       width:62.5em;
+       border-style:none;}
+
+.title_table_image_cell {border-bottom:thin solid #000000;}
+
+.title_table_design_cell {vertical-align:bottom;
+        font-size:1.875em;
+        text-align:right;
+        border-bottom:thin solid #000000;}
+
+.title_table_date_cell{font-size:1.25em;
+        vertical-align:bottom;
+        text-align:left;
+        border-bottom:thick solid #943634}
+
+.sg_row {font-size:inherit;
+         font-family:inherit;
+         color:inherit;
+         border-style:solid;
+         border-width:thin;}
+
+.sg_cell {margin:0;
+          padding:1em;
+          border-width:inherit;
+          border-style:inherit;
+          font-size:inherit;
+          font-family:inherit;
+          color:inherit;}
+
+.sg_cell_first_row {margin:0;
+          padding:1em;
+          border-width:inherit;
+          border-style:inherit;
+          border-bottom:thick solid #943634;
+          font-size:inherit;
+          font-family:inherit;
+          color:inherit;}
+
+.sg_caption {text-align:left;
+             caption-side:bottom;
+             font-family:inherit;
+             font-size:inherit;}
+</style>
+</head>
+<body>
+<table class="title_table">
+<tr>
+<td class="title_table_image_cell"></td>
+<td class="title_table_design_cell">systolic_array</td>
+</tr>
+<tr>
+<td colspan=2 class="title_table_date_cell"><b></b></td>
+</tr>
+</table>
+<h1>int systolic_array_Initialize(systolic_array* InstancePtr, u16 DeviceId)</h1>
+<p>
+Initialize systolic_array pointer with a specifc instance of the device based device id.
+<br/>
+  @param InstancePtr to be initialized
+<br/>
+  @param DeviceId device id assigned to the device in xparameters.h
+<br/>
+<br/>
+  @return int XST_SUCCESS if initialization is successful
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_unload_write(systolic_array *InstancePtr, u32 Data);</h1>
+<p>
+ Write to gateway_in_unload gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_unload instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_unload.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_unload.<br/>
+<br/>
+</p>
+<h1>u32 systolic_array_gateway_in_unload_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_unload gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_unload instance to operate on.<br/>
+<br/>
+ @return	u32<br/>
+
+ @note    In_unload.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_mode_write(systolic_array *InstancePtr, u32 Data);</h1>
+<p>
+ Write to gateway_in_mode gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_mode instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_mode.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_mode.<br/>
+<br/>
+</p>
+<h1>u32 systolic_array_gateway_in_mode_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_mode gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_mode instance to operate on.<br/>
+<br/>
+ @return	u32<br/>
+
+ @note    In_mode.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_clear_write(systolic_array *InstancePtr, u32 Data);</h1>
+<p>
+ Write to gateway_in_clear gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_clear instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_clear.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_clear.<br/>
+<br/>
+</p>
+<h1>u32 systolic_array_gateway_in_clear_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_clear gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_clear instance to operate on.<br/>
+<br/>
+ @return	u32<br/>
+
+ @note    In_clear.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_capture_write(systolic_array *InstancePtr, u32 Data);</h1>
+<p>
+ Write to gateway_in_capture gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_capture instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_capture.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_capture.<br/>
+<br/>
+</p>
+<h1>u32 systolic_array_gateway_in_capture_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_capture gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_capture instance to operate on.<br/>
+<br/>
+ @return	u32<br/>
+
+ @note    In_capture.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_b3_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_b3 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b3 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_b3.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_b3.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_b3_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_b3 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b3 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_b3.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_b2_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_b2 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b2 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_b2.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_b2.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_b2_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_b2 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b2 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_b2.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_b1_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_b1 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b1 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_b1.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_b1.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_b1_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_b1 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b1 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_b1.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_b0_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_b0 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b0 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_b0.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_b0.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_b0_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_b0 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_b0 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_b0.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_a3_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_a3 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a3 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_a3.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_a3.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_a3_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_a3 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a3 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_a3.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_a2_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_a2 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a2 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_a2.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_a2.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_a2_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_a2 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a2 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_a2.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_a1_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_a1 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a1 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_a1.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_a1.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_a1_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_a1 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a1 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_a1.<br/>
+<br/>
+</p>
+<h1>void systolic_array_gateway_in_a0_write(systolic_array *InstancePtr, int Data);</h1>
+<p>
+ Write to gateway_in_a0 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a0 instance to operate on.<br/>
+ @param	Data is value to be written to gateway gateway_in_a0.<br/>
+<br/>
+ @return	None.<br/>
+<br/>
+ @note    In_a0.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_in_a0_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_in_a0 gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_in_a0 instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    In_a0.<br/>
+<br/>
+</p>
+<h1>int systolic_array_gateway_out_serial_c_read(systolic_array *InstancePtr);</h1>
+<p>
+ Read from gateway_out_serial_c gateway of systolic_array. Assignments are LSB-justified.<br/>
+<br/>
+ @param	InstancePtr is the gateway_out_serial_c instance to operate on.<br/>
+<br/>
+ @return	int<br/>
+
+ @note    Output_serial_c.<br/>
+<br/>
+</p>
+</body>
+</html>

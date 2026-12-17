@@ -1,0 +1,38 @@
+QRD verification (Q4.12, 1 LSB = 2.441e-04)
+Found 2 test matrices.
+
+===== Project 5 sample matrix =====
+cond(A_q) = 102.190
+Input quantization max|A_q - A| = 1.125e-04 (0.46 LSB)
+
+  [Q*R = A]
+    max|QR - A_q|  = 2.617e-04 (1.07 LSB)   <- algorithm/fixed-point error
+    max|QR - A|    = 2.705e-04 (1.11 LSB)   <- includes input quantization
+    ||QR-A_q||_F / ||A_q||_F = 2.654e-04
+  [Q'Q = I]  max abs error = 6.036e-04 (2.47 LSB)
+  [Lower triangle of R] max|R(i>j)| = 0.000e+00 (0.00 LSB)
+  [Compared with MATLAB qr()]
+    max|Q_hw - Q_ref| = 3.504e-04 (1.44 LSB)
+    max|R_hw - R_ref| = 1.342e-04 (0.55 LSB)  (upper-triangular part)
+    Note: a negative diagonal entry in board R was sign-normalized before comparison.
+  Pass/fail (main.cpp limits): QR PASS, orthogonality PASS, lower triangle PASS
+
+===== additional mixed-sign matrix =====
+cond(A_q) = 2.059
+Input quantization max|A_q - A| = 0.000e+00 (0.00 LSB)
+
+  [Q*R = A]
+    max|QR - A_q|  = 4.447e-04 (1.82 LSB)   <- algorithm/fixed-point error
+    max|QR - A|    = 4.447e-04 (1.82 LSB)   <- includes input quantization
+    ||QR-A_q||_F / ||A_q||_F = 1.869e-04
+  [Q'Q = I]  max abs error = 3.278e-04 (1.34 LSB)
+  [Lower triangle of R] max|R(i>j)| = 0.000e+00 (0.00 LSB)
+  [Compared with MATLAB qr()]
+    max|Q_hw - Q_ref| = 2.603e-04 (1.07 LSB)
+    max|R_hw - R_ref| = 2.220e-04 (0.91 LSB)  (upper-triangular part)
+  Pass/fail (main.cpp limits): QR PASS, orthogonality PASS, lower triangle PASS
+
+===== Summary (absolute errors) =====
+test                                   QR-A_q       QR-A     rel(F)      Q'Q-I    tril(R)   Q vs ref   R vs ref
+Project 5 sample matrix              2.62e-04   2.71e-04   2.65e-04   6.04e-04   0.00e+00   3.50e-04   1.34e-04
+additional mixed-sign matrix         4.45e-04   4.45e-04   1.87e-04   3.28e-04   0.00e+00   2.60e-04   2.22e-04

@@ -1,0 +1,23 @@
+VERIFY_CONNECTIVITY use new engine.
+
+******** Start: VERIFY CONNECTIVITY ********
+Start Time: Sun Nov 15 16:25:02 2026
+
+Design Name: cordic_fixed_core
+Database Units: 1000
+Design Boundary: (0.0000, 0.0000) (387.7800, 381.8000)
+Error Limit = 1000; Warning Limit = 50
+Check all nets
+**** 16:25:02 **** Processed 5000 nets.
+
+Begin Summary 
+  Found no problems or warnings.
+End Summary
+
+End Time: Sun Nov 15 16:25:03 2026
+Time Elapsed: 0:00:01.0
+
+******** End: VERIFY CONNECTIVITY ********
+  Verification Complete : 0 Viols.  0 Wrngs.
+  (CPU Time: 0:00:00.8  MEM: 0.953M)
+

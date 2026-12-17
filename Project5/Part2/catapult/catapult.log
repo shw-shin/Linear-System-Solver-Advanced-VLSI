@@ -1,0 +1,278 @@
+//  Catapult Ultra Synthesis 2022.2_1/1019737 (Production Release) Mon Nov 21 20:05:27 PST 2022
+//  
+//          Copyright (c) Siemens EDA, 1996-2022, All Rights Reserved.
+//                        UNPUBLISHED, LICENSED SOFTWARE.
+//             CONFIDENTIAL AND PROPRIETARY INFORMATION WHICH IS THE
+//                   PROPERTY OF SIEMENS EDA OR ITS LICENSORS.
+//  
+//  Running on Linux ss665@opal.clear8.rice.edu 4.18.0-553.153.1.el8_10.x86_64 x86_64 aol
+//  
+//  Package information: SIFLIBS v25.2_1.0, HLS_PKGS v25.2_1.0, 
+//                       SIF_TOOLKITS v25.2_1.0, SIF_XILINX v25.2_1.0, 
+//                       SIF_ALTERA v25.2_1.0, CCS_LIBS v25.2_1.0, 
+//                       CDS_PPRO v2022.1, CDS_DesigChecker v2022.2, 
+//                       CDS_OASYS v21.1_2.5, CDS_PSR v22.1_0.5, 
+//                       DesignPad v2.78_1.0
+//  
+//  Start time Sun Nov 15 02:48:51 2026
+# -------------------------------------------------
+# Logging session transcript to file "/tmp/log2003858d032ca12.0"
+dofile ./catapult.tcl
+# > set TOP "cordic_fixed"
+# cordic_fixed
+# > set CLK_PERIOD 10.0
+# 10.0
+# > set RUNDIR [file dirname [file normalize [info script]]]
+# /storage-home/s/ss665/elec522/project5
+# > cd $RUNDIR
+# > puts "=== CATAPULT CORDIC: Initializing Solution ==="
+# === CATAPULT CORDIC: Initializing Solution ===
+# > solution new -state initial
+# Info: Branching solution 'solution.v2' at state 'initial' (PRJ-2)
+# solution.v2
+# > solution options set /Input/CppStandard c++11
+# c++11
+# > solution options set /Input/CompilerFlags -DUSE_CATAPULT
+# -DUSE_CATAPULT
+# > solution design set $TOP -top
+# solution design set cordic_fixed -top (HC-8)
+# > solution options set /Flows/SCVerify/USE_NCSIM true
+# true
+# > solution file add "$RUNDIR/cordic_fixed.cpp" -type C++
+# /INPUTFILES/1
+# > solution file add "$RUNDIR/cordic_fixed.h" -type C++
+# /INPUTFILES/2
+# > puts "=== CATAPULT CORDIC: Compile ==="
+# === CATAPULT CORDIC: Compile ===
+# > go compile
+# Info: Starting transformation 'analyze' on solution 'solution.v2' (SOL-8)
+# Creating project directory '/storage-home/s/ss665/elec522/project5/Catapult/'. (PRJ-1)
+# Moving session transcript to file "/storage-home/s/ss665/elec522/project5/catapult.log"
+# Front End called with arguments: -- /storage-home/s/ss665/elec522/project5/cordic_fixed.h /storage-home/s/ss665/elec522/project5/cordic_fixed.cpp (CIN-69)
+# Edison Design Group C++/C Front End - Version 6.3 (CIN-1)
+# $PROJECT_HOME/cordic_fixed.cpp(45): Pragma 'hls_design<top>' detected on routine 'cordic_fixed' (CIN-6)
+# Source file analysis completed (CIN-68)
+# Info: Completed transformation 'analyze' on solution 'solution.v2': elapsed time 4.80 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'compile' on solution 'cordic_fixed.v1' (SOL-8)
+# Generating synthesis internal form... (CIN-3)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Found top design routine 'cordic_fixed' specified by directive (CIN-52)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Synthesizing routine 'cordic_fixed' (CIN-13)
+# Warning: $PROJECT_HOME/cordic_fixed.cpp(7): Instantiating global variable 'kPi' which may be accessed outside this scope (CIN-18)
+# Warning: $PROJECT_HOME/cordic_fixed.cpp(8): Instantiating global variable 'kTwoPi' which may be accessed outside this scope (CIN-18)
+# Warning: $PROJECT_HOME/cordic_fixed.cpp(9): Instantiating global variable 'kHalfPi' which may be accessed outside this scope (CIN-18)
+# Warning: $PROJECT_HOME/cordic_fixed.cpp(11): Instantiating global variable 'kAngleLut' which may be accessed outside this scope (CIN-18)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Inlining routine 'cordic_fixed' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator==<16, 4, true, AC_RND, AC_SAT>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator==<16, 4, true, AC_RND, AC_SAT>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator<<16, 4, true, AC_RND, AC_SAT>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator==<16, 4, true, AC_RND, AC_SAT>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator<<24, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>=<24, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $PROJECT_HOME/cordic_fixed.cpp(104): Pragma 'hls_unroll<yes>' detected on '/cordic_fixed/core/cordic_iteration' (CIN-203)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>=<22, 4, true, AC_RND, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator<<24, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><24, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><24, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $PROJECT_HOME/cordic_fixed.cpp(34): Inlining routine 'cordic_scale_shift_add' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $PROJECT_HOME/cordic_fixed.cpp(34): Inlining routine 'cordic_scale_shift_add' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $MGC_HOME/shared/include/ac_fixed.h(1308): Inlining routine 'operator>><28, 6, true, AC_TRN, AC_WRAP>' (CIN-14)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Optimizing block '/cordic_fixed' ... (CIN-4)
+# $PROJECT_HOME/cordic_fixed.cpp(105): Loop '/cordic_fixed/core/cordic_iteration' iterated at most 16 times. (LOOP-2)
+# Warning: $PROJECT_HOME/cordic_fixed.cpp(11): Reducing the number of bits used to represent array elements of '<unnamed>::kAngleLut.rom#1', from '22' bits to '18' bits. (MEM-87)
+# Design 'cordic_fixed' was read (SOL-1)
+# Makefile for Original Design + Testbench written to file './scverify/Verify_orig_cxx_osci.mk'
+# Info: CDesignChecker Shell script written to '/storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/CDesignChecker/design_checker.sh'
+# Info: Completed transformation 'compile' on solution 'cordic_fixed.v1': elapsed time 3.36 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'compile': Total ops = 252, Real ops = 81, Vars = 45 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "=== CATAPULT CORDIC: Technology Library Setup ==="
+# === CATAPULT CORDIC: Technology Library Setup ===
+# > options set /ComponentLibs/TechLibSearchPath \
+# >     "/clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/nangate"
+# /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/nangate
+# > solution library add nangate-45nm_beh
+# > go libraries
+# Info: Starting transformation 'libraries' on solution 'cordic_fixed.v1' (SOL-8)
+# Reading component library '$MGC_HOME/pkgs/siflibs/mgc_busdefs.lib' [mgc_busdefs]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/stdops.lib' [STDOPS]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/fpops.lib' [FPOPS]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/ccs_ioport.lib' [ccs_ioport]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/mgc_ioport.lib' [mgc_ioport]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/cds_assert/assert_ops.lib' [ASSERT_OPS]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/cds_assert/assert_mods.lib' [assert_mods]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/ccs_connections.lib' [ccs_connections]... (LIB-49)
+# Reading component library '$MGC_HOME/pkgs/siflibs/nangate/nangate-45nm_beh.lib' [nangate-45nm_beh]... (LIB-49)
+# Warning: No Encrypted Liberty technology libraries have been specified (LIB-192)
+# Warning: No Process Technology File (PTF) technology libraries have been specified (LIB-192)
+# Warning: Could not read Synopsys DB technology library file 'NangateOpenCellLibrary_typical_ccs.db' specified in a catapult library, in the paths specified (/clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/nangate) (LIB-147)
+# Warning: Downstream flows that depend on a Synopsys DB file(s) will not be able to run. Please check option ComponentLibs/TechLibSearchPath. (LIB-191)
+# Info: Completed transformation 'libraries' on solution 'cordic_fixed.v1': elapsed time 0.66 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'libraries': Total ops = 252, Real ops = 81, Vars = 45 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "=== CATAPULT CORDIC: Clock Setup & Assembly ==="
+# === CATAPULT CORDIC: Clock Setup & Assembly ===
+# > directive set -CLOCKS [list clk [list -CLOCK_PERIOD $CLK_PERIOD]]
+# /CLOCKS {clk {-CLOCK_PERIOD 10.0}}
+# > go assembly
+# Info: Starting transformation 'assembly' on solution 'cordic_fixed.v1' (SOL-8)
+# Info: Completed transformation 'assembly' on solution 'cordic_fixed.v1': elapsed time 0.23 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'assembly': Total ops = 253, Real ops = 81, Vars = 45 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "=== CATAPULT CORDIC: Architect ==="
+# === CATAPULT CORDIC: Architect ===
+# > go architect
+# Info: Starting transformation 'loops' on solution 'cordic_fixed.v1' (SOL-8)
+# $PROJECT_HOME/cordic_fixed.cpp(105): Loop '/cordic_fixed/core/cordic_iteration' is being fully unrolled (16 times). (LOOP-7)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Loop '/cordic_fixed/core/main' is left rolled. (LOOP-4)
+# Info: Completed transformation 'loops' on solution 'cordic_fixed.v1': elapsed time 1.10 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'loops': Total ops = 541, Real ops = 212, Vars = 113 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'memories' on solution 'cordic_fixed.v1' (SOL-8)
+# $PROJECT_HOME/cordic_fixed.cpp(46): I/O-Port Resource '/cordic_fixed/x_in:rsc' (from var: x_in) mapped to 'ccs_ioport.ccs_in' (size: 16). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(46): I/O-Port Resource '/cordic_fixed/y_in:rsc' (from var: y_in) mapped to 'ccs_ioport.ccs_in' (size: 16). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(46): I/O-Port Resource '/cordic_fixed/theta_in:rsc' (from var: theta_in) mapped to 'ccs_ioport.ccs_in' (size: 16). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(46): I/O-Port Resource '/cordic_fixed/rotate_mode:rsc' (from var: rotate_mode) mapped to 'ccs_ioport.ccs_in' (size: 1). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(47): I/O-Port Resource '/cordic_fixed/x_out:rsc' (from var: x_out) mapped to 'ccs_ioport.ccs_out' (size: 16). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(47): I/O-Port Resource '/cordic_fixed/y_out:rsc' (from var: y_out) mapped to 'ccs_ioport.ccs_out' (size: 16). (MEM-2)
+# $PROJECT_HOME/cordic_fixed.cpp(47): I/O-Port Resource '/cordic_fixed/z_out:rsc' (from var: z_out) mapped to 'ccs_ioport.ccs_out' (size: 16). (MEM-2)
+# Info: Completed transformation 'memories' on solution 'cordic_fixed.v1': elapsed time 0.90 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'memories': Total ops = 563, Real ops = 212, Vars = 120 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'cluster' on solution 'cordic_fixed.v1' (SOL-8)
+# Info: Completed transformation 'cluster' on solution 'cordic_fixed.v1': elapsed time 0.06 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'cluster': Total ops = 563, Real ops = 212, Vars = 120 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'architect' on solution 'cordic_fixed.v1' (SOL-8)
+# Design 'cordic_fixed' contains '361' real operations. (SOL-11)
+# Warning: Extrapolation detected. Script '/storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/adjust_char_library.tcl' generated. (LIB-142)
+# Info: Completed transformation 'architect' on solution 'cordic_fixed.v1': elapsed time 1.84 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'architect': Total ops = 864, Real ops = 361, Vars = 237 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "=== CATAPULT CORDIC: Allocate ==="
+# === CATAPULT CORDIC: Allocate ===
+# > go allocate
+# Info: Starting transformation 'allocate' on solution 'cordic_fixed.v1' (SOL-8)
+# Performing concurrent resource allocation and scheduling on '/cordic_fixed/core' (CRAAS-1)
+# Info: Select qualified components for data operations ... (CRAAS-3)
+# Info: Apply resource constraints on data operations ... (CRAAS-4)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Prescheduled LOOP '/cordic_fixed/core/main' (3 c-steps) (SCHD-7)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Prescheduled LOOP '/cordic_fixed/core/core:rlp' (0 c-steps) (SCHD-7)
+# $PROJECT_HOME/cordic_fixed.cpp(46): Prescheduled SEQUENTIAL '/cordic_fixed/core' (total length 3 c-steps) (SCHD-8)
+# Info: $PROJECT_HOME/cordic_fixed.cpp(46): Initial schedule of SEQUENTIAL '/cordic_fixed/core': Latency = 2, Area (Datapath, Register, Total) = 24052.86, 989.52, 25042.38 (CRAAS-11)
+# At least one feasible schedule exists. (CRAAS-9)
+# Info: $PROJECT_HOME/cordic_fixed.cpp(46): Final schedule of SEQUENTIAL '/cordic_fixed/core': Latency = 31, Area (Datapath, Register, Total) = 5320.58, 2087.57, 7408.15 (CRAAS-12)
+# Resource allocation and scheduling done. (CRAAS-2)
+# Netlist written to file 'schedule.gnt' (NET-4)
+# Info: Completed transformation 'allocate' on solution 'cordic_fixed.v1': elapsed time 4.45 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'allocate': Total ops = 864, Real ops = 361, Vars = 237 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "=== CATAPULT CORDIC: Extract RTL ==="
+# === CATAPULT CORDIC: Extract RTL ===
+# > go extract
+# Info: Starting transformation 'schedule' on solution 'cordic_fixed.v1' (SOL-8)
+# Performing concurrent resource allocation and scheduling on '/cordic_fixed/core' (CRAAS-1)
+# Global signal 'x_in:rsc.dat' added to design 'cordic_fixed' for component 'x_in:rsci' (LIB-3)
+# Global signal 'y_in:rsc.dat' added to design 'cordic_fixed' for component 'y_in:rsci' (LIB-3)
+# Global signal 'theta_in:rsc.dat' added to design 'cordic_fixed' for component 'theta_in:rsci' (LIB-3)
+# Global signal 'rotate_mode:rsc.dat' added to design 'cordic_fixed' for component 'rotate_mode:rsci' (LIB-3)
+# Global signal 'x_out:rsc.dat' added to design 'cordic_fixed' for component 'x_out:rsci' (LIB-3)
+# Global signal 'y_out:rsc.dat' added to design 'cordic_fixed' for component 'y_out:rsci' (LIB-3)
+# Global signal 'z_out:rsc.dat' added to design 'cordic_fixed' for component 'z_out:rsci' (LIB-3)
+# Global signal 'x_in.triosy.lz' added to design 'cordic_fixed' for component 'x_in.triosy:obj' (LIB-3)
+# Global signal 'y_in.triosy.lz' added to design 'cordic_fixed' for component 'y_in.triosy:obj' (LIB-3)
+# Global signal 'theta_in.triosy.lz' added to design 'cordic_fixed' for component 'theta_in.triosy:obj' (LIB-3)
+# Global signal 'rotate_mode.triosy.lz' added to design 'cordic_fixed' for component 'rotate_mode.triosy:obj' (LIB-3)
+# Global signal 'x_out.triosy.lz' added to design 'cordic_fixed' for component 'x_out.triosy:obj' (LIB-3)
+# Global signal 'y_out.triosy.lz' added to design 'cordic_fixed' for component 'y_out.triosy:obj' (LIB-3)
+# Global signal 'z_out.triosy.lz' added to design 'cordic_fixed' for component 'z_out.triosy:obj' (LIB-3)
+# Report written to file 'cycle.rpt'
+# Info: Completed transformation 'schedule' on solution 'cordic_fixed.v1': elapsed time 15.50 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'schedule': Total ops = 1221, Real ops = 325, Vars = 215 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'dpfsm' on solution 'cordic_fixed.v1' (SOL-8)
+# Performing FSM extraction... (FSM-1)
+# Creating shared register '0#10.dfmergedata(14:1).lpi#1.dfm#2' for variables '0#10.dfmergedata(14:1).lpi#1.dfm#2, _qr(14:1).sva#1, z#12(21:8).lpi#1.dfm' (2 registers deleted). (FSM-3)
+# Creating shared register 'z#5.lpi#1.dfm' for variables 'z#5.lpi#1.dfm, z#6.lpi#1.dfm, z#5.sva, z#2.lpi#1.dfm, z#7.lpi#1.dfm, angle.sva' (5 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:next_x#10.lpi#1.dfm' for variables 'cordic_iteration:next_x#10.lpi#1.dfm, cordic_iteration:next_x#12.lpi#1.dfm, cordic_iteration:next_x#14.lpi#1.dfm, cordic_iteration:next_x#5.lpi#1.dfm, cordic_iteration:next_x#7.lpi#1.dfm, cordic_iteration:next_x.lpi#1.dfm, x.lpi#1.dfm' (6 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:next_x#11.lpi#1.dfm' for variables 'cordic_iteration:next_x#11.lpi#1.dfm, cordic_iteration:next_x#13.lpi#1.dfm, cordic_iteration:next_x#15.lpi#1.dfm, cordic_iteration:next_x#6.lpi#1.dfm, cordic_iteration:next_x#8.lpi#1.dfm' (4 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:next_y#10.lpi#1.dfm' for variables 'cordic_iteration:next_y#10.lpi#1.dfm, cordic_iteration:next_y#11.lpi#1.dfm, cordic_iteration:next_y#12.lpi#1.dfm, cordic_iteration:next_y#13.lpi#1.dfm, cordic_iteration:next_y#14.lpi#1.dfm, cordic_iteration:next_y#15.lpi#1.dfm, cordic_iteration:next_y#5.lpi#1.dfm, cordic_iteration:next_y#6.lpi#1.dfm, cordic_iteration:next_y#7.lpi#1.dfm, cordic_iteration:next_y#8.lpi#1.dfm, cordic_iteration:next_y#9.lpi#1.dfm, cordic_iteration:next_y.lpi#1.dfm, y.lpi#1.dfm' (12 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:positive:_qr#1.lpi#1.dfm' for variables 'cordic_iteration:positive:_qr#1.lpi#1.dfm, cordic_iteration:positive:_qr#10.lpi#1.dfm, cordic_iteration:positive:_qr#11.lpi#1.dfm, cordic_iteration:positive:_qr#12.lpi#1.dfm, cordic_iteration:positive:_qr#13.lpi#1.dfm, cordic_iteration:positive:_qr#14.lpi#1.dfm, cordic_iteration:positive:_qr#15.lpi#1.dfm, cordic_iteration:positive:_qr#4.lpi#1.dfm, cordic_iteration:positive:_qr#5.lpi#1.dfm, cordic_iteration:positive:_qr#6.lpi#1.dfm, cordic_iteration:positive:_qr#7.lpi#1.dfm, cordic_iteration:positive:_qr#8.lpi#1.dfm, cordic_iteration:positive:_qr#9.lpi#1.dfm, cordic_iteration:positive:_qr.lpi#1.dfm, if:if:and#17.itm' (14 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:positive:_qr#2.lpi#1.dfm' for variables 'cordic_iteration:positive:_qr#2.lpi#1.dfm, else#3:slc()(22).svs, if:if:and#20.itm(6)' (2 registers deleted). (FSM-3)
+# Creating shared register 'else#1:and#1.ssc' for variables 'else#1:and#1.ssc, if#3:slc(if#3:acc#1)(22).svs, if:if:and.itm' (2 registers deleted). (FSM-3)
+# Creating shared register 'cordic_scale_shift_add#1:positive:acc#5.itm' for variables 'cordic_scale_shift_add#1:positive:acc#5.itm, cordic_scale_shift_add:positive:acc#5.itm, z#11(21:9).lpi#1.dfm' (2 registers deleted). (FSM-3)
+# Creating shared register 'cordic_scale_shift_add#1:positive:acc#8.itm' for variables 'cordic_scale_shift_add#1:positive:acc#8.itm, cordic_scale_shift_add:positive:acc#8.itm, z#4(21:2).lpi#1.dfm' (2 registers deleted). (FSM-3)
+# Creating shared register 'cordic_scale_shift_add#1:positive:acc#8.itm' for variables 'cordic_scale_shift_add#1:positive:acc#8.itm, cordic_scale_shift_add:positive:acc#8.itm, z#4(21:2).lpi#1.dfm, cordic_scale_shift_add#1:positive:acc#5.itm, cordic_scale_shift_add:positive:acc#5.itm, z#11(21:9).lpi#1.dfm, y#1(22:6).lpi#1.dfm#2, if#3:acc.itm(20:5), z#14(21:6).lpi#1.dfm' (3 registers deleted). (FSM-3)
+# Creating shared register 'cordic_iteration:next_x#4.lpi#1.dfm(23:3)' for variables 'cordic_iteration:next_x#4.lpi#1.dfm(23:3), 0#10.dfmergedata(14:1).lpi#1.dfm#2, _qr(14:1).sva#1, z#12(21:8).lpi#1.dfm, cordic_iteration:next_y#1(23:6).lpi#1.dfm, z#16(21:4).lpi#1.dfm' (2 registers deleted). (FSM-3)
+# Info: Completed transformation 'dpfsm' on solution 'cordic_fixed.v1': elapsed time 1.16 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'dpfsm': Total ops = 1649, Real ops = 808, Vars = 270 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'instance' on solution 'cordic_fixed.v1' (SOL-8)
+# Netlist written to file 'schematic.nlv' (NET-4)
+# Info: Completed transformation 'instance' on solution 'cordic_fixed.v1': elapsed time 3.73 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'instance': Total ops = 2769, Real ops = 1041, Vars = 2686 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# Info: Starting transformation 'extract' on solution 'cordic_fixed.v1' (SOL-8)
+# Report written to file 'rtl.rpt'
+# Generating scverify_top.cpp
+# Netlist written to file 'rtl.vhdl' (NET-4)
+# generate concat
+# order file name is: rtl.vhdl_order.txt
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_in_v1.vhd
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_out_v1.vhd
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/mgc_io_sync_v2.vhd
+# Add dependent file: ./rtl.vhdl
+# Finished writing concatenated file: /storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/concat_rtl.vhdl
+# order file name is: rtl.vhdl_order_sim.txt
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_in_v1.vhd
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_out_v1.vhd
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/mgc_io_sync_v2.vhd
+# Add dependent file: ./rtl.vhdl
+# Finished writing concatenated simulation file: /storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/concat_sim_rtl.vhdl
+# Generating SCVerify testbench files
+# Makefile for RTL VHDL output 'rtl.vhdl' vs Untimed C++ written to file './scverify/Verify_rtl_vhdl_msim.mk'
+# Makefile for RTL VHDL output 'rtl.vhdl' vs Untimed C++ written to file './scverify/Verify_rtl_vhdl_ncsim.mk'
+# Makefile for Concat RTL VHDL output 'concat_sim_rtl.vhdl' vs Untimed C++ written to file './scverify/Verify_concat_sim_rtl_vhdl_msim.mk'
+# Makefile for Concat RTL VHDL output 'concat_sim_rtl.vhdl' vs Untimed C++ written to file './scverify/Verify_concat_sim_rtl_vhdl_ncsim.mk'
+# Netlist written to file 'rtl.v' (NET-4)
+# generate concat
+# order file name is: rtl.v_order.txt
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_in_v1.v
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_out_v1.v
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/mgc_io_sync_v2.v
+# Add dependent file: ./rtl.v
+# Finished writing concatenated file: /storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/concat_rtl.v
+# order file name is: rtl.v_order_sim.txt
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_in_v1.v
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/ccs_out_v1.v
+# Add dependent file: /clear/apps/siemens-2023/catapult/2022.2_1/Mgc_home/pkgs/siflibs/mgc_io_sync_v2.v
+# Add dependent file: ./rtl.v
+# Finished writing concatenated simulation file: /storage-home/s/ss665/elec522/project5/Catapult/cordic_fixed.v1/concat_sim_rtl.v
+# Makefile for RTL Verilog output 'rtl.v' vs Untimed C++ written to file './scverify/Verify_rtl_v_msim.mk'
+# Makefile for RTL Verilog output 'rtl.v' vs Untimed C++ written to file './scverify/Verify_rtl_v_ncsim.mk'
+# Makefile for Concat RTL Verilog output 'concat_sim_rtl.v' vs Untimed C++ written to file './scverify/Verify_concat_sim_rtl_v_msim.mk'
+# Makefile for Concat RTL Verilog output 'concat_sim_rtl.v' vs Untimed C++ written to file './scverify/Verify_concat_sim_rtl_v_ncsim.mk'
+# Info: Completed transformation 'extract' on solution 'cordic_fixed.v1': elapsed time 12.06 seconds, memory usage 1361944kB, peak memory usage 1361944kB (SOL-9)
+# Info: Design complexity at end of 'extract': Total ops = 3082, Real ops = 1160, Vars = 340 (SOL-21)
+# Info: Project was written to disk. (PRJ-10)
+# > puts "========================================================="
+# =========================================================
+# > puts "=== CATAPULT CORDIC RTL GENERATION COMPLETE ==="
+# === CATAPULT CORDIC RTL GENERATION COMPLETE ===
+# > puts "========================================================="
+# =========================================================
+# > end dofile ./catapult.tcl
+// Finish time Sun Nov 15 02:50:06 2026, time elapsed 1:15, peak memory 1.30GB, exit status 0

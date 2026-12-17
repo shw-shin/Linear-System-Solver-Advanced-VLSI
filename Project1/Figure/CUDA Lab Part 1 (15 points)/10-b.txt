@@ -1,0 +1,92 @@
+===========================================================
+Performance= 0.0835 Mops/s, Time= 0.1198 msec, Size= 10 Ops
+WorkgroupSize: Threads= 10, Blocks= 1, Total Threads= 10
+
+Vector length is 10
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {9,10} + {90,100} = {99,110}
+===========================================================
+Performance= 1.0957 Mops/s, Time= 0.0913 msec, Size= 100 Ops
+WorkgroupSize: Threads= 100, Blocks= 1, Total Threads= 100
+
+Vector length is 100
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {99,100} + {990,1000} = {1089,1100}
+===========================================================
+Performance= 2.2711 Mops/s, Time= 0.0881 msec, Size= 200 Ops
+WorkgroupSize: Threads= 200, Blocks= 1, Total Threads= 200
+
+Vector length is 200
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {199,200} + {1990,2000} = {2189,2200}
+===========================================================
+Performance= 5.4863 Mops/s, Time= 0.0911 msec, Size= 500 Ops
+WorkgroupSize: Threads= 500, Blocks= 1, Total Threads= 500
+
+Vector length is 500
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {499,500} + {4990,5000} = {5489,5500}
+===========================================================
+Performance= 7.9611 Mops/s, Time= 0.0942 msec, Size= 750 Ops
+WorkgroupSize: Threads= 750, Blocks= 1, Total Threads= 750
+
+Vector length is 750
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {749,750} + {7490,7500} = {8239,8250}
+===========================================================
+Performance= 8.2064 Mops/s, Time= 0.1219 msec, Size= 1000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 1, Total Threads= 1000
+
+Vector length is 1000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {999,1000} + {9990,10000} = {10989,11000}
+===========================================================
+Performance= 11.5161 Mops/s, Time= 0.1085 msec, Size= 1250 Ops
+WorkgroupSize: Threads= 625, Blocks= 2, Total Threads= 1250
+
+Vector length is 1250
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {1249,1250} + {12490,12500} = {13739,13750}
+===========================================================
+Performance= 16.0972 Mops/s, Time= 0.0932 msec, Size= 1500 Ops
+WorkgroupSize: Threads= 750, Blocks= 2, Total Threads= 1500
+
+Vector length is 1500
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {1499,1500} + {14990,15000} = {16489,16500}
+===========================================================
+Performance= 22.9695 Mops/s, Time= 0.0871 msec, Size= 2000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 2, Total Threads= 2000
+
+Vector length is 2000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {1999,2000} + {19990,20000} = {21989,22000}
+===========================================================
+Performance= 53.6573 Mops/s, Time= 0.0932 msec, Size= 5000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 5, Total Threads= 5000
+
+Vector length is 5000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {4999,5000} + {49990,50000} = {54989,55000}
+===========================================================
+Performance= 109.7261 Mops/s, Time= 0.0911 msec, Size= 10000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 10, Total Threads= 10000
+
+Vector length is 10000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {9999,10000} + {99990,100000} = {109989,110000}
+===========================================================
+Performance= 179.3915 Mops/s, Time= 0.1394 msec, Size= 25000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 25, Total Threads= 25000
+
+Vector length is 25000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {24999,25000} + {249990,250000} = {274989,275000}
+===========================================================
+Performance= 466.0919 Mops/s, Time= 0.1373 msec, Size= 64000 Ops
+WorkgroupSize: Threads= 1000, Blocks= 64, Total Threads= 64000
+
+Vector length is 64000
+First 8 values {1,2,3,4,5,6,7,8} + {10,20,30,40,50,60,70,80} = {11,22,33,44,55,66,77,88}
+Final 2 values of vector {63999,64000} + {639990,640000} = {703989,704000}
+===========================================================

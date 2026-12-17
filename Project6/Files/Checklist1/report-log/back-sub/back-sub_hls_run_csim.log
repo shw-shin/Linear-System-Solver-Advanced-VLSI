@@ -1,0 +1,210 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/p6_backsub 
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/datasets.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/datasets.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_solver.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_solver.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.h' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.h' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/elec522/ss665/Project6/src/fpga_hls/tb_p6_chain.cpp' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding test bench file 'C:/elec522/ss665/Project6/src/fpga_hls/tb_p6_chain.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-D HW_COSIM' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying ini 'syn.top=p6_backsub' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu3eg-sfvc784-2-e' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1465] Applying ini 'clock=10ns' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(21)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'clock_uncertainty=2ns' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(22)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2ns.
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(23)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=1' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(24)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/elec522/ss665/Project6/Vitis-back-sub/hls_component/hls_config.cfg(5)
+INFO: [SIM 211-200] Executing Code Analyzer instead of classic HLS C simulation
+INFO: [SIM 211-200] Cleaning
+slxcmd:0:0: info: [ Cleaned build and execution files ]
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp as hardware code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp as hardware code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp as hardware code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp as hardware code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/tb_p6_chain.cpp as test bench code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp as test bench code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp as test bench code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp as test bench code with instrumentation
+INFO: [HLS 211-200] Compiling source code C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp as test bench code with instrumentation
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp:13:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h:8:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:41:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp:13:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h:8:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:53:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+2 warnings generated.
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp:12:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h:8:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:41:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp:12:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h:8:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:53:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+2 warnings generated.
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp:12:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h:9:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:41:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp:12:
+In file included from C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h:9:
+C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h:53:13: warning: unexpected pragma argument '__attribute__', expects identifier [-Winvalid-hls-pragmas]
+#pragma HLS INLINE
+            ^
+c:\xilinx\vitis\2024.2\vcxx\data\autopilot/etc/ap_common.h:138:23: note: expanded from macro 'INLINE'
+#define INLINE inline __attribute__((always_inline))
+                      ^
+2 warnings generated.
+INFO: [HLS 211-200] Linking hardware code
+INFO: [HLS 211-200] Transforming hardware bitcode
+INFO: [HLS 211-200] Linking executable
+INFO: [HLS 211-200] Computing HLS IR Information
+INFO: [HLS 211-200] Determining source code dependencies
+INFO: [SIM 211-200] Running executable
+ELEC 522 Project 6 - HLS chain testbench (QRD -> Q^T b -> back-sub)
+
+========== conv_mode = 0 (method 1: PS conversion, raw Q4.12 words) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode = 1 (method 2: PL float<->fixed conversion) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode 0 vs 1 ==========
+  dataset 1: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 2: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 3: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+
+SUMMARY failures=0 -> TEST PASSED
+INFO: [SIM 211-200] Analyzing trace data
+INFO: [SIM 211-208] Running Code Analyzer
+WARNING: [SIM 211-206] Code Analyzer does not display the impact of the partition pragma for dataflow channels (C:\elec522\ss665\Project6\Vitis-back-sub\hls_component\src\fpga_hls\p6_backsub.cpp:33:1)
+WARNING: [SIM 211-206] Code Analyzer does not display the impact of the partition pragma for dataflow channels (C:\elec522\ss665\Project6\Vitis-back-sub\hls_component\src\fpga_hls\p6_backsub.cpp:34:1)
+WARNING: [SIM 211-206] Code Analyzer does not display the impact of the partition pragma for dataflow channels (C:\elec522\ss665\Project6\Vitis-back-sub\hls_component\src\fpga_hls\p6_backsub.cpp:35:1)
+WARNING: [SIM 211-203] Code Analyzer does not display the impact of the unroll pragma for tasks (C:\elec522\ss665\Project6\src\fpga_hls\p6_backsub.cpp:51:1)
+INFO: [SIM 211-210] Code Analyzer finished
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 32.012 seconds; peak allocated memory: 263.906 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 36s

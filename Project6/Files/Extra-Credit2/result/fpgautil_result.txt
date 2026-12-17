@@ -1,0 +1,72 @@
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$ sudo chmod +x /usr/local/bin/fpgautil
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$ which fpgautil
+/usr/local/bin/fpgautil
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$ sh load_bitstream.sh
+Error: This binary requires root access to execute.
+operating
+Time taken to load BIN is 203.000000 Milli Secondsil$ sudo sh load_bitstream.sh
+BIN FILE loaded through FPGA manager successfully
+operating
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$ sudo sh build.sh
++ g++ -O2 -Wall -std=c++17 -D_FILE_OFFSET_BITS=64 -I.. -isystem ../ap_include main_linux.cpp -o p6_linux_app
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$ sudo sh run.sh
+FPGA manager state: operating
+DMA page: phys 0x83c671000 (inside HP0 DDR window: yes)
+=== ELEC 522 Project 6, extra (3): Linux C++ (fpgautil), float on ARM, PL accelerator conv_mode 1 ===
+timer = std::chrono::steady_clock, reps = 1000
+Base: qrd 0x80020000  matvec 0x80010000  backsub 0x80000000
+Buffers (phys): A 0x83c671000 b 0x83c671040 QT 0x83c671080 R 0x83c6710c0 y 0x83c671100 x 0x83c671140
+Buffers (virt): A 0xffff9da50000 b 0xffff9da50040 QT 0xffff9da50080 R 0xffff9da500c0 y 0xffff9da50100 x 0xffff9da50140
+Register readback / idle self-test: PASS
+
+Dataset 1: official fraction sample
+    MATLAB x  = [  0.803354  -0.379573   0.295732   0.131098]
+    SW x       = [  0.803354  -0.379573   0.295732   0.131097]
+      max|x - x_matlab| = 1.650e-07 (0.0007 LSB)  ||Ax-b|| = 3.644e-08
+      SW time us: first 3.270  min 1.440  avg 1.387
+    PL R diag = [  0.974609   0.762451   0.380615  -0.231689]
+    PL y      = [  0.902832  -0.063477   0.172852  -0.030273]
+    PL x       = [  0.803223  -0.379883   0.296875   0.130615]
+      max|x - x_matlab| = 1.143e-03 (4.68 LSB)  ||Ax-b|| = 3.470e-04  max|x_PL - x_SW| = 4.68 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 21.750  min 20.910  avg 22.013
+      PL stages avg us: pack+flush 0.362 QRD 6.785 mat-vec 4.925 back-sub 10.461 inval+unpack 0.589
+      speedup SW/PL (avg) = 0.06
+
+Dataset 2: Linear1.m integer system scaled by 1/4
+    MATLAB x  = [  0.196610   1.332203   0.755932  -0.850847]
+    SW x       = [  0.196610   1.332204   0.755932  -0.850848]
+      max|x - x_matlab| = 3.231e-07 (0.0013 LSB)  ||Ax-b|| = 3.878e-07
+      SW time us: first 2.670  min 1.440  avg 1.395
+    PL R diag = [  4.623291   2.600342   1.738281   0.330566]
+    PL y      = [  2.135986   2.406250   1.034912  -0.281738]
+    PL x       = [  0.197266   1.333008   0.756348  -0.852295]
+      max|x - x_matlab| = 1.447e-03 (5.93 LSB)  ||Ax-b|| = 7.816e-04  max|x_PL - x_SW| = 5.93 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 23.040  min 20.910  avg 21.952
+      PL stages avg us: pack+flush 0.339 QRD 6.730 mat-vec 4.833 back-sub 10.533 inval+unpack 0.603
+      speedup SW/PL (avg) = 0.06
+
+Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    MATLAB x  = [  0.500000  -0.250000   0.750000  -1.000000]
+    SW x       = [  0.500000  -0.250000   0.750000  -1.000000]
+      max|x - x_matlab| = 1.192e-07 (0.0005 LSB)  ||Ax-b|| = 2.823e-07
+      SW time us: first 1.710  min 1.440  avg 1.401
+    PL R diag = [  2.091553   1.791260   1.753662   1.519775]
+    PL y      = [  0.904053  -0.452881   0.265625  -1.519775]
+    PL x       = [  0.500244  -0.250000   0.750000  -1.000000]
+      max|x - x_matlab| = 2.441e-04 (1.00 LSB)  ||Ax-b|| = 5.107e-04  max|x_PL - x_SW| = 1.00 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 21.030  min 20.910  avg 21.904
+      PL stages avg us: pack+flush 0.342 QRD 6.722 mat-vec 4.813 back-sub 10.535 inval+unpack 0.598
+      speedup SW/PL (avg) = 0.06
+
+=== Summary: avg us per solve (Linux C++ (fpgautil), float on ARM, conv_mode 1) ===
+  SW only float (C++)  total (3 datasets) 4.182
+  PL accelerated       total (3 datasets) 65.868  (min-based 62.730)
+  PL stage totals: pack+flush 1.042 QRD 20.237 mat-vec 14.571 back-sub 31.529 inval+unpack 1.790
+  speedup SW/PL (total) = 0.06
+  RESULT: ALL PASS (failures 0)
+=== done ===
+DMA page physical address unchanged after the run: yes
+xilinx@pynq:~/jupyter_notebooks/ss665/p6cpp/fpgautil$

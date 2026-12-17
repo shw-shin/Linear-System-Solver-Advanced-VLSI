@@ -1,0 +1,69 @@
+
+==================== Dataset 1: official fraction sample ====================
+cond(A) = 11.2596
+x (MATLAB A\b)      = [  0.803354 -0.379573  0.295732  0.131098]
+x (Givens double)   = [  0.803354 -0.379573  0.295732  0.131098]
+||A*x - b||_2 (MATLAB) = 5.551e-17
+Givens vs MATLAB qr (sign-aligned): max|dQ| = 3.331e-16, max|dR| = 1.110e-16
+
+quantity                     max|v|   ap_fixed<16,4>   ap_fixed<16,3>
+A                            0.9000      PASS x 8.89      PASS x 4.44
+b                            0.8000      PASS x10.00      PASS x 5.00
+Q^T                          0.9691      PASS x 8.26      PASS x 4.13
+R                            0.9747      PASS x 8.21      PASS x 4.10
+mat-vec partial sums         0.9029      PASS x 8.86      PASS x 4.43
+y = Q^T b                    0.9029      PASS x 8.86      PASS x 4.43
+back-sub y updates           0.8370      PASS x 9.56      PASS x 4.78
+x                            0.8034      PASS x 9.96      PASS x 4.98
+
+Fixed-point emulation (exact rotations, quantize every stored value):
+format                max|dx|      LSB   rel ||dx||     ||Ax-b||    sat
+ap_fixed<16,4>      6.014e-04     2.46    9.901e-04    4.696e-04      0
+ap_fixed<16,3>      4.823e-04     3.95    6.147e-04    2.348e-04      0
+
+==================== Dataset 2: Linear1.m integer system scaled by 1/4 ====================
+cond(A) = 29.5770
+x (MATLAB A\b)      = [  0.196610  1.332203  0.755932 -0.850847]
+x (Givens double)   = [  0.196610  1.332203  0.755932 -0.850847]
+||A*x - b||_2 (MATLAB) = 4.441e-16
+Givens vs MATLAB qr (sign-aligned): max|dQ| = 5.551e-16, max|dR| = 8.882e-16
+
+quantity                     max|v|   ap_fixed<16,4>   ap_fixed<16,3>
+A                            4.0000      PASS x 2.00      FAIL x 1.00
+b                            2.5000      PASS x 3.20      PASS x 1.60
+Q^T                          0.8806      PASS x 9.08      PASS x 4.54
+R                            4.6233      PASS x 1.73      FAIL x 0.87
+mat-vec partial sums         2.8540      PASS x 2.80      PASS x 1.40
+y = Q^T b                    2.4059      PASS x 3.33      PASS x 1.66
+back-sub y updates           5.8166      PASS x 1.38      FAIL x 0.69
+x                            1.3322      PASS x 6.00      PASS x 3.00
+
+Fixed-point emulation (exact rotations, quantize every stored value):
+format                max|dx|      LSB   rel ||dx||     ||Ax-b||    sat
+ap_fixed<16,4>      7.150e-04     2.93    5.328e-04    1.029e-03      0
+ap_fixed<16,3>      4.354e-01  3566.63    2.472e-01    1.943e+00      8
+
+==================== Dataset 3: P5 mixed-sign matrix, b = A*x_true ====================
+cond(A) = 2.0591
+x (MATLAB A\b)      = [  0.500000 -0.250000  0.750000 -1.000000]
+x (Givens double)   = [  0.500000 -0.250000  0.750000 -1.000000]
+x_true              = [  0.500000 -0.250000  0.750000 -1.000000]  max|x - x_true| = 2.220e-16
+||A*x - b||_2 (MATLAB) = 4.578e-16
+Givens vs MATLAB qr (sign-aligned): max|dQ| = 2.220e-16, max|dR| = 2.220e-16
+
+quantity                     max|v|   ap_fixed<16,4>   ap_fixed<16,3>
+A                            2.0000      PASS x 4.00      PASS x 2.00
+b                            1.3125      PASS x 6.10      PASS x 3.05
+Q^T                          0.9562      PASS x 8.37      PASS x 4.18
+R                            2.0917      PASS x 3.82      PASS x 1.91
+mat-vec partial sums         1.5197      PASS x 5.26      PASS x 2.63
+y = Q^T b                    1.5197      PASS x 5.26      PASS x 2.63
+back-sub y updates           1.3151      PASS x 6.08      PASS x 3.04
+x                            1.0000      PASS x 8.00      PASS x 4.00
+
+Fixed-point emulation (exact rotations, quantize every stored value):
+format                max|dx|      LSB   rel ||dx||     ||Ax-b||    sat
+ap_fixed<16,4>      2.441e-04     1.00    1.783e-04    4.767e-04      0
+ap_fixed<16,3>      1.221e-04     1.00    8.915e-05    2.263e-04      0
+
+Wrote: C:\elec522\ss665\Project6\matlab\out

@@ -1,0 +1,50 @@
+Opened with baud rate: 115200
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Oct 12 2026  -  21:57:02
+PMU-FW is not running, certain applications may not be supported.
+--- Start of the Program ---
+
+========================================
+TEST 1: MATRIX-MATRIX MODE
+========================================
+Hardware result:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+Software result:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+Done output = 1
+Matrix-matrix test: PASSED
+Matrix-matrix PL counts (AXI write + compute + AXI read) = 403
+Matrix-matrix PL time (s) = 1.209e-05
+Matrix-matrix PS counts (software computation only) = 115
+Matrix-matrix PS time (s) = 3.45e-06
+Matrix-matrix speedup (PS / PL) = 0.28536
+
+========================================
+TEST 2: MATRIX-VECTOR MODE
+========================================
+Hardware result:
+30 0 0 0 
+70 0 0 0 
+110 0 0 0 
+150 0 0 0 
+Software result:
+30 0 0 0 
+70 0 0 0 
+110 0 0 0 
+150 0 0 0 
+Done output = 1
+Matrix-vector test: PASSED
+Matrix-vector PL counts (AXI write + compute + AXI read) = 358
+Matrix-vector PL time (s) = 1.074e-05
+Matrix-vector PS counts (software computation only) = 41
+Matrix-vector PS time (s) = 1.23e-06
+Matrix-vector speedup (PS / PL) = 0.114525
+
+Overall result: ALL TESTS PASSED
+--- End of the Program ---

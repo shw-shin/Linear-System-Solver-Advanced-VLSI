@@ -1,0 +1,667 @@
+================================================================
+== Vivado RTL Synthesis Results
+================================================================
++ General Information:
+    * Date:            Fri Dec 04 01:01:36 -0600 2026
+    * Version:         2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:         p6_matvec
+    * Solution:        hls (Vivado IP Flow Target)
+    * Product family:  zynquplus
+    * Target device:   xczu3eg-sfvc784-2-e
+
+
+================================================================
+== Run Constraints & Options
+================================================================
++ Design Constraints & Options:
+    * RTL Synthesis target clock:  10 ns
+    * C-Synthesis target clock:    10 ns
+    * C-Synthesis uncertainty:     2 ns
+
++ RTL Synthesis Options:
+    * config_export -vivado_synth_strategy:     default
+    * config_export -vivado_synth_design_args:  -directive sdx_optimization_effort_high
+
++ Reporting Options:
+    * config_export -vivado_report_level:      2
+    * config_export -vivado_max_timing_paths:  10
+
+
+================================================================
+== RTL Synthesis Resource Summary
+================================================================
+LUT:              3444
+FF:               2792
+DSP:              4
+BRAM:             2
+URAM:             0
+SRL:              246
+
+
+================================================================
+== RTL Synthesis Timing Summary
+================================================================
+* Timing was met
++----------------+-------------+
+| Timing         | Period (ns) |
++----------------+-------------+
+| Target         | 10.000      |
+| Post-Synthesis | 4.439       |
++----------------+-------------+
+
+
+================================================================
+== RTL Synthesis Resources
+================================================================
++-----------------------------------------------+------+------+-----+------+------+-----+--------+------+---------+----------+--------+
+| Name                                          | LUT  | FF   | DSP | BRAM | URAM | SRL | Pragma | Impl | Latency | Variable | Source |
++-----------------------------------------------+------+------+-----+------+------+-----+--------+------+---------+----------+--------+
+| inst                                          | 3444 | 2792 | 4   | 2    |      |     |        |      |         |          |        |
+|   (inst)                                      |      | 219  |     |      |      |     |        |      |         |          |        |
+|   CTRL_s_axi_U                                | 253  | 277  |     |      |      |     |        |      |         |          |        |
+|   fpext_32ns_64_2_no_dsp_1_U84                | 1532 | 97   |     |      |      |     |        |      |         |          |        |
+|     (fpext_32ns_64_2_no_dsp_1_U84)            | 40   | 97   |     |      |      |     |        |      |         |          |        |
+|   gmem_m_axi_U                                | 1258 | 1688 |     | 2    |      |     |        |      |         |          |        |
+|   grp_p6_matvec_Pipeline_LoadM_fu_204         | 120  | 358  |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_matvec_Pipeline_LoadM_fu_204)     | 107  | 356  |     |      |      |     |        |      |         |          |        |
+|   grp_p6_matvec_Pipeline_LoadV_fu_228         | 55   | 99   |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_matvec_Pipeline_LoadV_fu_228)     | 43   | 97   |     |      |      |     |        |      |         |          |        |
+|   grp_p6_matvec_Pipeline_RowVector_fu_240     | 226  | 54   | 4   |      |      |     |        |      |         |          |        |
+|     (grp_p6_matvec_Pipeline_RowVector_fu_240) | 73   | 52   |     |      |      |     |        |      |         |          |        |
+|     mul_16s_16s_32_1_1_U48                    |      |      | 1   |      |      |     |        |      |         |          |        |
+|     mul_16s_16s_32_1_1_U50                    |      |      | 1   |      |      |     |        |      |         |          |        |
+|     mul_16s_16s_32_1_1_U52                    | 137  |      | 1   |      |      |     |        |      |         |          |        |
+|     mul_16s_16s_32_1_1_U54                    | 5    |      | 1   |      |      |     |        |      |         |          |        |
++-----------------------------------------------+------+------+-----+------+------+-----+--------+------+---------+----------+--------+
+
+
+================================================================
+== RTL Synthesis Fail Fast
+================================================================
++-----------------------------------------------------------+-----------+--------+--------+
+| Criteria                                                  | Guideline | Actual | Status |
++-----------------------------------------------------------+-----------+--------+--------+
+| LUT                                                       | 70%       | 4.88%  | OK     |
+| FD                                                        | 50%       | 1.98%  | OK     |
+| LUTRAM+SRL                                                | 25%       | 0.85%  | OK     |
+| CARRY8                                                    | 25%       | 1.05%  | OK     |
+| MUXF7                                                     | 15%       | 0.10%  | OK     |
+| DSP                                                       | 80%       | 1.11%  | OK     |
+| RAMB/FIFO                                                 | 80%       | 0.46%  | OK     |
+| DSP+RAMB+URAM (Avg)                                       | 70%       | 0.79%  | OK     |
+| BUFGCE* + BUFGCTRL                                        | 24        | 0      | OK     |
+| DONT_TOUCH (cells/nets)                                   | 0         | 0      | OK     |
+| MARK_DEBUG (nets)                                         | 0         | 0      | OK     |
+| Control Sets                                              | 1323      | 105    | OK     |
+| Average Fanout for modules > 100k cells                   | 4         | 2.55   | OK     |
+| Max Average Fanout for modules > 100k cells               | 4         | 0      | OK     |
+| Non-FD high fanout nets > 10k loads                       | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| TIMING-6 (No common primary clock between related clocks) | 0         | 0      | OK     |
+| TIMING-7 (No common node between related clocks)          | 0         | 0      | OK     |
+| TIMING-8 (No common period between related clocks)        | 0         | 0      | OK     |
+| TIMING-14 (LUT on the clock tree)                         | 0         | 0      | OK     |
+| TIMING-35 (No common node in paths with the same clock)   | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| Number of paths above max LUT budgeting (0.300ns)         | 0         | 0      | OK     |
+| Number of paths above max Net budgeting (0.208ns)         | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+
+
+================================================================
+== RTL Synthesis Timing Paths
+================================================================
+* Timing was met
++-------+-------+--------------------------------------------------+---------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+| Path  | SLACK | STARTPOINT PIN                                   | ENDPOINT PIN                                                              | LOGIC LEVELS | MAX FANOUT | DATAPATH DELAY | DATAPATH LOGIC | DATAPATH NET |
+|       |       |                                                  |                                                                           |              |            |                |          DELAY |        DELAY |
++-------+-------+--------------------------------------------------+---------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+| Path1 | 5.561 | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]/C | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]/D    |           18 |         72 |          4.420 |          1.351 |        3.069 |
+| Path2 | 5.561 | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]/C | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]/D |           18 |         72 |          4.420 |          1.351 |        3.069 |
+| Path3 | 5.601 | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]/C | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]/D         |           18 |         72 |          4.380 |          1.314 |        3.066 |
+| Path4 | 5.601 | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]/C | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]/D         |           18 |         72 |          4.380 |          1.314 |        3.066 |
+| Path5 | 5.601 | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]/C | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]/D         |           18 |         72 |          4.380 |          1.314 |        3.066 |
++-------+-------+--------------------------------------------------+---------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | Path1 Cells                                                                                               | Primitive Type    |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_1     | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]                                      | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_1  | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]                                   | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_12_reg_1551[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/neg_src_0_i_reg_1546[0]_i_1          | CLB.LUT.LUT5      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_11_reg_1263[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]                                           | REGISTER.SDR.FDRE |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | Path2 Cells                                                                                               | Primitive Type    |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_1     | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]                                      | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_1  | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]                                   | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_12_reg_1551[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/neg_src_0_i_reg_1546[0]_i_1          | CLB.LUT.LUT5      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_11_reg_1263[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]                                           | REGISTER.SDR.FDRE |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | Path3 Cells                                                                                               | Primitive Type    |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_1     | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]                                      | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_1  | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]                                   | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_12_reg_1551[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/neg_src_0_i_reg_1546[0]_i_1          | CLB.LUT.LUT5      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_11_reg_1263[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]                                           | REGISTER.SDR.FDRE |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | Path4 Cells                                                                                               | Primitive Type    |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_1     | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]                                      | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_1  | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]                                   | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_12_reg_1551[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/neg_src_0_i_reg_1546[0]_i_1          | CLB.LUT.LUT5      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_11_reg_1263[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]                                           | REGISTER.SDR.FDRE |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | Path5 Cells                                                                                               | Primitive Type    |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_1     | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/deleted_ones_0_i_reg_1541_reg[0]                                      | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_1  | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/deleted_ones_0_i322_reg_1253_reg[0]                                   | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_12_reg_1551[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/and_ln44_12_reg_1551_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[0]_i_3    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_19              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536[0]_i_57              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_31       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_28       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_17       | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[7]_i_4        | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526_reg[7]_i_2    | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_26_reg_1536_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_28    | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i_reg_1541[0]_i_6     | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/neg_src_0_i_reg_1546[0]_i_1          | CLB.LUT.LUT5      |
+    | grp_p6_matvec_Pipeline_LoadM_fu_204/neg_src_0_i_reg_1546_reg[0]                                           | REGISTER.SDR.FDRE |
+    | fpext_32ns_64_2_no_dsp_1_U84/din0_buf1_reg[30]                                                            | REGISTER.SDR.FDRE |
+    | i_synth/FLT_TO_FLT_OP.SPD.OP/OUTPUT/m_axis_result_tdata[63]_INST_0_i_1                                    | CLB.LUT.LUT4      |
+    | i_synth/m_axis_result_tdata[55]_INST_0                                                                    | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/ref_tmp_i_i_i_reg_1526[0]_i_5                                                | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_17       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_18       | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i_reg_1526[0]_i_7        | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/icmp_ln44_6_reg_1243_reg[0]_i_3      | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_17              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248[0]_i_59              | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_30      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_27      | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_16      | CLB.LUT.LUT3      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238[7]_i_4       | CLB.LUT.LUT5      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/ref_tmp_i_i_i3_reg_1238_reg[7]_i_2   | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/tmp_18_reg_1248_reg[0]_i_3           | CLB.CARRY.CARRY8  |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_29 | CLB.LUT.LUT2      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/deleted_ones_0_i322_reg_1253[0]_i_6  | CLB.LUT.LUT6      |
+    | fpext_32ns_64_2_no_dsp_1_U84/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip_u/and_ln44_11_reg_1263[0]_i_1          | CLB.LUT.LUT6      |
+    | grp_p6_matvec_Pipeline_LoadV_fu_228/and_ln44_11_reg_1263_reg[0]                                           | REGISTER.SDR.FDRE |
+    +-----------------------------------------------------------------------------------------------------------+-------------------+
+
+
+================================================================
+== RTL Synthesis Vivado Reports
+================================================================
++--------------------------+------------------------------------------------------------------+
+| Report Type              | Report Location                                                  |
++--------------------------+------------------------------------------------------------------+
+| design_analysis          | impl/verilog/report/p6_matvec_design_analysis_synth.rpt          |
+| failfast                 | impl/verilog/report/p6_matvec_failfast_synth.rpt                 |
+| power                    | impl/verilog/report/p6_matvec_power_synth.rpt                    |
+| timing                   | impl/verilog/report/p6_matvec_timing_synth.rpt                   |
+| timing_paths             | impl/verilog/report/p6_matvec_timing_paths_synth.rpt             |
+| utilization              | impl/verilog/report/p6_matvec_utilization_synth.rpt              |
+| utilization_hierarchical | impl/verilog/report/p6_matvec_utilization_hierarchical_synth.rpt |
++--------------------------+------------------------------------------------------------------+
+
+

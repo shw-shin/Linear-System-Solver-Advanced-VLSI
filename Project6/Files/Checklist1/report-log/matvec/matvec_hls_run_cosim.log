@@ -1,0 +1,459 @@
+  **** HLS Build v2024.2 5238294
+INFO: [HLS 200-2005] Using work_dir C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec 
+INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/datasets.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/datasets.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(10)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_backsub.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_hls_common.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_matvec.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_qrd.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/p6_solver.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/p6_solver.h' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(17)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.h' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project6/src/fpga_hls/qrd_cordic_internal.h' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.file=C:/elec522/ss665/Project6/src/fpga_hls/tb_p6_chain.cpp' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(19)
+INFO: [HLS 200-10] Adding test bench file 'C:/elec522/ss665/Project6/src/fpga_hls/tb_p6_chain.cpp' to the project
+INFO: [HLS 200-1465] Applying ini 'tb.cflags=-D HW_COSIM' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(20)
+INFO: [HLS 200-1465] Applying ini 'syn.top=p6_matvec' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(7)
+INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying ini 'part=xczu3eg-sfvc784-2-e' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying ini 'clock=10ns' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(21)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying ini 'clock_uncertainty=2ns' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(22)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2ns.
+INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(23)
+INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=1' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(24)
+INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/elec522/ss665/Project6/Vitis/hls_component/hls_config.cfg(5)
+INFO: [COSIM 212-47] Using XSIM for RTL simulation.
+INFO: [COSIM 212-14] Instrumenting C test bench ...
+   Build using "C:/Xilinx/Vitis/2024.2/vcxx/libexec/clang++"
+   Compiling apatb_p6_matvec.cpp
+   Compiling qrd_cordic_internal.cpp_pre.cpp.tb.cpp
+   Compiling p6_matvec.cpp_pre.cpp.tb.cpp
+   Compiling p6_backsub.cpp_pre.cpp.tb.cpp
+   Compiling tb_p6_chain.cpp_pre.cpp.tb.cpp
+   Compiling p6_qrd.cpp_pre.cpp.tb.cpp
+   Compiling apatb_p6_matvec_ir.ll
+   Generating cosim.tv.exe
+INFO: [COSIM 212-302] Starting C TB testing ... 
+ELEC 522 Project 6 - HLS chain testbench (QRD -> Q^T b -> back-sub)
+
+========== conv_mode = 0 (method 1: PS conversion, raw Q4.12 words) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode = 1 (method 2: PL float<->fixed conversion) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode 0 vs 1 ==========
+  dataset 1: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 2: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 3: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+
+SUMMARY failures=0 -> TEST PASSED
+INFO: [COSIM 212-333] Generating C post check test bench ...
+INFO: [COSIM 212-12] Generating RTL test bench ...
+WARNING: C:/Xilinx/Vivado/2024.2/tps/win64/jre11.0.16_1 does not exist.
+
+****** Vivado v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Fri Dec  4 00:49:35 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source run_vivado_gen_ip.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:11 . Memory (MB): peak = 396.613 ; gain = 108.684
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+WARNING: [IP_Flow 19-4832] The IP name 'p6_matvec_fpext_32ns_64_2_no_dsp_1_ip' you have specified is long. The Windows operating system has path length limitations. It is recommended you use shorter names to reduce the likelihood of issues.
+create_ip: Time (s): cpu = 00:00:03 ; elapsed = 00:00:07 . Memory (MB): peak = 447.977 ; gain = 51.363
+INFO: [IP_Flow 19-1686] Generating 'Synthesis' target for IP 'p6_matvec_fpext_32ns_64_2_no_dsp_1_ip'...
+INFO: [IP_Flow 19-1686] Generating 'Simulation' target for IP 'p6_matvec_fpext_32ns_64_2_no_dsp_1_ip'...
+INFO: [Common 17-206] Exiting Vivado at Fri Dec  4 00:50:08 2026...
+INFO: [COSIM 212-1] *** C/RTL co-simulation file generation completed. ***
+INFO: [COSIM 212-323] Starting verilog simulation. 
+INFO: [COSIM 212-15] Starting XSIM ...
+
+C:\elec522\ss665\Project6\Vitis\hls_component\p6_matvec\hls\sim\verilog>set PATH= 
+
+C:\elec522\ss665\Project6\Vitis\hls_component\p6_matvec\hls\sim\verilog>call C:/Xilinx/Vivado/2024.2/bin/xelab xil_defaultlib.apatb_p6_matvec_top glbl -Oenable_linking_all_libraries  -prj p6_matvec.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm  -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib "ieee_proposed=./ieee_proposed" -s p6_matvec  
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe xil_defaultlib.apatb_p6_matvec_top glbl -Oenable_linking_all_libraries -prj p6_matvec.prj -L smartconnect_v1_0 -L axi_protocol_checker_v1_1_12 -L axi_protocol_checker_v1_1_13 -L axis_protocol_checker_v1_1_11 -L axis_protocol_checker_v1_1_12 -L xil_defaultlib -L unisims_ver -L xpm -L floating_point_v7_0_24 -L floating_point_v7_1_19 --lib ieee_proposed=./ieee_proposed -s p6_matvec 
+Multi-threading is on. Using 18 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/ip/xil_defaultlib/p6_matvec_fpext_32ns_64_2_no_dsp_1_ip.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_fpext_32ns_64_2_no_dsp_1_ip
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/glbl.v" into library work
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/AESL_axi_master_gmem.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_master_gmem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/AESL_axi_slave_CTRL.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module AESL_axi_slave_CTRL
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec.autotb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module apatb_p6_matvec_top
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_bitselect_1ns_54ns_32s_1_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_bitselect_1ns_54ns_32s_1_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_ctlz_16_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_ctlz_16_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_CTRL_s_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_CTRL_s_axi
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_flow_control_loop_pipe_sequential_init.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_flow_control_loop_pipe_sequential_init
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_fpext_32ns_64_2_no_dsp_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_fpext_32ns_64_2_no_dsp_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_gmem_m_axi.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_load
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_store
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_read
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_write
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_burst_converter
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_throttle
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_reg_slice
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_fifo
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_srl
+INFO: [VRFC 10-311] analyzing module p6_matvec_gmem_m_axi_mem
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_mul_16s_16s_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_mul_16s_16s_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_p6_matvec_Pipeline_LoadM.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_p6_matvec_Pipeline_LoadM
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_p6_matvec_Pipeline_LoadV.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_p6_matvec_Pipeline_LoadV
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_p6_matvec_Pipeline_RowVector.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_p6_matvec_Pipeline_RowVector
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_sparsemux_7_2_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_sparsemux_7_2_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_sparsemux_7_2_1_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_sparsemux_7_2_1_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_sparsemux_7_2_32_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_sparsemux_7_2_32_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_sparsemux_9_2_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_sparsemux_9_2_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec_sparsemux_9_3_16_1_1.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module p6_matvec_sparsemux_9_3_16_1_1
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/dataflow_monitor.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module dataflow_monitor
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_viv_comp
+Compiling package ieee.numeric_std
+Compiling package xbip_utils_v3_0_14.xbip_utils_v3_0_14_pkg
+Compiling package axi_utils_v2_0_10.axi_utils_v2_0_10_pkg
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_consts
+Compiling package ieee.math_real
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_exp_table...
+Compiling package mult_gen_v12_0_22.mult_gen_v12_0_22_pkg
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_signed
+Compiling package floating_point_v7_1_19.floating_point_v7_1_19_pkg
+Compiling package floating_point_v7_1_19.flt_utils
+Compiling package unisim.vcomponents
+Compiling package xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv_comp
+Compiling package xil_defaultlib.$unit_dataflow_monitor_sv
+Compiling module xil_defaultlib.p6_matvec_bitselect_1ns_54ns_32s...
+Compiling module xil_defaultlib.p6_matvec_sparsemux_7_2_16_1_1(d...
+Compiling module xil_defaultlib.p6_matvec_sparsemux_7_2_1_1_1(se...
+Compiling module xil_defaultlib.p6_matvec_sparsemux_9_3_16_1_1(d...
+Compiling module xil_defaultlib.p6_matvec_flow_control_loop_pipe...
+Compiling module xil_defaultlib.p6_matvec_p6_matvec_Pipeline_Loa...
+Compiling module xil_defaultlib.p6_matvec_p6_matvec_Pipeline_Loa...
+Compiling module xil_defaultlib.p6_matvec_sparsemux_9_2_16_1_1(d...
+Compiling module xil_defaultlib.p6_matvec_mul_16s_16s_32_1_1(NUM...
+Compiling module xil_defaultlib.p6_matvec_ctlz_16_16_1_1(din_WID...
+Compiling module xil_defaultlib.p6_matvec_sparsemux_7_2_32_1_1(d...
+Compiling module xil_defaultlib.p6_matvec_p6_matvec_Pipeline_Row...
+Compiling module xil_defaultlib.p6_matvec_CTRL_s_axi
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_mem(MEM_STY...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(MEM_ST...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_store(NUM_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_mem(MEM_STY...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(MEM_ST...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_load(NUM_RE...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_reg_slice(D...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_burst_conve...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_reg_slice(D...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_srl(DATA_WI...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_fifo(DATA_W...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_throttle(CO...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_reg_slice(D...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_write(CONSE...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_reg_slice(D...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi_read(C_USER...
+Compiling module xil_defaultlib.p6_matvec_gmem_m_axi(CONSERVATIV...
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=23,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=8,length=0)\]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=4,length=0)\]
+Compiling architecture struct of entity floating_point_v7_1_19.carry_chain [\carry_chain(c_xdevicefamily="ki...]
+Compiling architecture synth of entity floating_point_v7_1_19.compare_eq_im [\compare_eq_im(c_xdevicefamily="...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(length=0,fast_input=true)...]
+Compiling architecture rtl of entity floating_point_v7_1_19.special_detect [\special_detect(a_fw=24,op_delay...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=2,length=0)\]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=4,length=0,fast_inp...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv_exp [\flt_to_flt_conv_exp(r_w=64,r_ew...]
+Compiling architecture synth of entity floating_point_v7_1_19.flt_dec_op [\flt_dec_op(c_xdevicefamily="zyn...]
+Compiling architecture rtl of entity floating_point_v7_1_19.flt_to_flt_conv [\flt_to_flt_conv(c_xdevicefamily...]
+Compiling module unisims_ver.x_lut1_mux2
+Compiling module unisims_ver.LUT1
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture synth of entity xbip_pipe_v3_0_10.xbip_pipe_v3_0_10_viv [\xbip_pipe_v3_0_10_viv(c_has_ce=...]
+Compiling architecture rtl of entity floating_point_v7_1_19.delay [\delay(width=64,length=0)\]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19_viv [\floating_point_v7_1_19_viv(c_xd...]
+Compiling architecture xilinx of entity floating_point_v7_1_19.floating_point_v7_1_19 [\floating_point_v7_1_19(c_xdevic...]
+Compiling module xil_defaultlib.p6_matvec_fpext_32ns_64_2_no_dsp...
+Compiling module xil_defaultlib.p6_matvec_fpext_32ns_64_2_no_dsp...
+Compiling module xil_defaultlib.p6_matvec
+Compiling module xil_defaultlib.AESL_axi_master_gmem
+Compiling module xil_defaultlib.AESL_axi_slave_CTRL
+Compiling module xil_defaultlib.nodf_module_intf_default
+Compiling module xil_defaultlib.upc_loop_intf(FSM_WIDTH=1)
+Compiling module xil_defaultlib.dataflow_monitor_1
+Compiling module xil_defaultlib.apatb_p6_matvec_top
+Compiling module work.glbl
+Built simulation snapshot p6_matvec
+
+****** xsim v2024.2 (64-bit)
+  **** SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+  **** IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+  **** SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+  **** Start of session at: Fri Dec  4 00:50:51 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source xsim.dir/p6_matvec/xsim_script.tcl
+# xsim {p6_matvec} -autoloadwcfg -tclbatch {p6_matvec.tcl}
+Time resolution is 1 ps
+source p6_matvec.tcl
+## run all
+////////////////////////////////////////////////////////////////////////////////////
+// Inter-Transaction Progress: Completed Transaction / Total Transaction
+// Intra-Transaction Progress: Measured Latency / Latency Estimation * 100%
+//
+// RTL Simulation : "Inter-Transaction Progress" ["Intra-Transaction Progress"] @ "Simulation Time"
+////////////////////////////////////////////////////////////////////////////////////
+// RTL Simulation : 0 / 6 [0.00%] @ "125000"
+// RTL Simulation : 1 / 6 [0.00%] @ "1435000"
+// RTL Simulation : 2 / 6 [0.00%] @ "2325000"
+// RTL Simulation : 3 / 6 [0.00%] @ "3215000"
+// RTL Simulation : 4 / 6 [0.00%] @ "4215000"
+// RTL Simulation : 5 / 6 [0.00%] @ "5105000"
+// RTL Simulation : 6 / 6 [100.00%] @ "5995000"
+////////////////////////////////////////////////////////////////////////////////////
+$finish called at time : 6055 ns : File "C:/elec522/ss665/Project6/Vitis/hls_component/p6_matvec/hls/sim/verilog/p6_matvec.autotb.v" Line 440
+## quit
+INFO: [Common 17-206] Exiting xsim at Fri Dec  4 00:50:53 2026...
+INFO: [COSIM 212-316] Starting C post checking ...
+ELEC 522 Project 6 - HLS chain testbench (QRD -> Q^T b -> back-sub)
+
+========== conv_mode = 0 (method 1: PS conversion, raw Q4.12 words) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode = 1 (method 2: PL float<->fixed conversion) ==========
+
+  Dataset 1: official fraction sample
+    R diag   = [ 0.974609  0.762451  0.380615 -0.231689]
+    y        = [ 0.902832 -0.063477  0.172852 -0.030273]
+    x (HLS)  = [ 0.803223 -0.379883  0.296875  0.130615]  status=0
+    x MATLAB = [ 0.803354 -0.379573  0.295732  0.131098]
+    PASS QRD  max|Q^T A - R|                2.559e-04 (  1.05 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.250e-04 (  1.33 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       7.045e-05 (  0.29 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.378e-04 (  0.56 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.143e-03 (  4.68 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 3.470e-04,  max|x_HLS - x_ARM<16,4>| = 1.465e-03 (6.00 LSB)
+
+  Dataset 2: Linear1.m integer system scaled by 1/4
+    R diag   = [ 4.623291  2.600342  1.738281  0.330566]
+    y        = [ 2.135986  2.406250  1.034912 -0.281738]
+    x (HLS)  = [ 0.197266  1.333008  0.756348 -0.852295]  status=0
+    x MATLAB = [ 0.196610  1.332203  0.755932 -0.850847]
+    PASS QRD  max|Q^T A - R|                1.099e-03 (  4.50 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                2.433e-04 (  1.00 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 2.441e-04 (  1.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     1.883e-05 (  0.08 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             1.447e-03 (  5.93 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 7.816e-04,  max|x_HLS - x_ARM<16,4>| = 7.324e-04 (3.00 LSB)
+
+  Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    R diag   = [ 2.091553  1.791260  1.753662  1.519775]
+    y        = [ 0.904053 -0.452881  0.265625 -1.519775]
+    x (HLS)  = [ 0.500244 -0.250000  0.750000 -1.000000]  status=0
+    x MATLAB = [ 0.500000 -0.250000  0.750000 -1.000000]
+    PASS QRD  max|Q^T A - R|                5.493e-04 (  2.25 LSB, limit 5.0e-03)
+    PASS QRD  max|Q^T Q - I|                3.278e-04 (  1.34 LSB, limit 5.0e-03)
+    PASS QRD  max|lower(R)|                 0.000e+00 (  0.00 LSB, limit 2.0e-03)
+    PASS MV   max|y - Q^T b (double)|       1.221e-04 (  0.50 LSB, limit 9.8e-04)
+    PASS BS   max|x - backsub(R,y) dbl|     9.226e-05 (  0.38 LSB, limit 9.8e-04)
+    PASS E2E  max|x - x_MATLAB|             2.441e-04 (  1.00 LSB, limit 4.0e-03)
+    INFO ||A x - b||_2 = 5.107e-04,  max|x_HLS - x_ARM<16,4>| = 2.441e-04 (1.00 LSB)
+
+========== conv_mode 0 vs 1 ==========
+  dataset 1: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 2: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+  dataset 3: max|x(mode0) - x(mode1)| = 0.000e+00 PASS
+
+SUMMARY failures=0 -> TEST PASSED
+INFO: [COSIM 212-1000] *** C/RTL co-simulation finished: PASS ***
+INFO: [HLS 200-112] Total CPU user time: 5 seconds. Total CPU system time: 4 seconds. Total elapsed time: 120.004 seconds; peak allocated memory: 332.121 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 2m 4s

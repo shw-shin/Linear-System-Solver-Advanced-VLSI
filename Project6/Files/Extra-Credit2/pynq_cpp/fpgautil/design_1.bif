@@ -1,0 +1,7 @@
+// ELEC 522 Project 6 - extra (3b): bootgen input to turn design_1.bit into design_1.bit.bin
+// for the Linux FPGA Manager (fpgautil). On the PC, in the folder that holds design_1.bit:
+//   bootgen -image design_1.bif -arch zynqmp -process_bitstream bin
+all:
+{
+    design_1.bit
+}

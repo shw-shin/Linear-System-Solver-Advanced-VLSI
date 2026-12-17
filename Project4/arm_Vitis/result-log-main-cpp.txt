@@ -1,0 +1,82 @@
+Opened with baud rate: 115200
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Oct 30 2026  -  00:11:35
+PMU-FW is not running, certain applications may not be supported.
+
+=== CORDIC IP test on ARM (AXI4-Lite) ===
+
+--- sin/cos and vector rotation (rotate_mode = 1) ---
+PASS sin/cos theta=0 [x_out (cos)]  HW=1.00000000  exp(double)=1.00000000  exp(quant)=1.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS sin/cos theta=0 [y_out (sin)]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS sin/cos theta=pi [x_out (cos)]  HW=-1.00000000  exp(double)=-1.00000000  exp(quant)=-1.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS sin/cos theta=pi [y_out (sin)]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=-0.00000891  err_dbl=0.000 LSB  err_quant=0.036 LSB
+PASS sin/cos theta=1.0 (extra) [x_out (cos)]  HW=0.54028320  exp(double)=0.54030231  exp(quant)=0.54030231  err_dbl=0.078 LSB  err_quant=0.078 LSB
+PASS sin/cos theta=1.0 (extra) [y_out (sin)]  HW=0.84155273  exp(double)=0.84147098  exp(quant)=0.84147098  err_dbl=0.335 LSB  err_quant=0.335 LSB
+PASS rotate (2,1) by pi [x_out]  HW=-2.00000000  exp(double)=-2.00000000  exp(quant)=-1.99999109  err_dbl=0.000 LSB  err_quant=0.036 LSB
+PASS rotate (2,1) by pi [y_out]  HW=-1.00000000  exp(double)=-1.00000000  exp(quant)=-1.00001782  err_dbl=0.000 LSB  err_quant=0.073 LSB
+PASS rotate (2,-1) by pi/3 (extra) [x_out]  HW=1.86621094  exp(double)=1.86602540  exp(quant)=1.86612200  err_dbl=0.760 LSB  err_quant=0.364 LSB
+PASS rotate (2,-1) by pi/3 (extra) [y_out]  HW=1.23193359  exp(double)=1.23205081  exp(quant)=1.23190449  err_dbl=0.480 LSB  err_quant=0.119 LSB
+PASS sin/cos theta=-pi/3 [x_out (cos)]  HW=0.50000000  exp(double)=0.50000000  exp(quant)=0.50006790  err_dbl=0.000 LSB  err_quant=0.278 LSB
+PASS sin/cos theta=-pi/3 [y_out (sin)]  HW=-0.86596680  exp(double)=-0.86602540  exp(quant)=-0.86598620  err_dbl=0.240 LSB  err_quant=0.079 LSB
+PASS sin/cos theta=pi/2 [x_out (cos)]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=-0.00000445  err_dbl=0.000 LSB  err_quant=0.018 LSB
+PASS sin/cos theta=pi/2 [y_out (sin)]  HW=1.00000000  exp(double)=1.00000000  exp(quant)=1.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS rotate (-1.5,0.5) by 2pi/3 [x_out]  HW=0.31713867  exp(double)=0.31698730  exp(quant)=0.31712256  err_dbl=0.620 LSB  err_quant=0.066 LSB
+PASS rotate (-1.5,0.5) by 2pi/3 [y_out]  HW=-1.54907227  exp(double)=-1.54903811  exp(quant)=-1.54901042  err_dbl=0.140 LSB  err_quant=0.253 LSB
+PASS rotate (0.75,-0.25) by -3pi/4 [x_out]  HW=-0.70703125  exp(double)=-0.70710678  exp(quant)=-0.70710914  err_dbl=0.309 LSB  err_quant=0.319 LSB
+PASS rotate (0.75,-0.25) by -3pi/4 [y_out]  HW=-0.35351562  exp(double)=-0.35355339  exp(quant)=-0.35354867  err_dbl=0.155 LSB  err_quant=0.135 LSB
+
+--- inverse tangent / radius (rotate_mode = 0) ---
+PASS atan(1/1) [angle (atan2)]  HW=0.78540039  exp(double)=0.78539816  exp(quant)=0.78539816  err_dbl=0.009 LSB  err_quant=0.009 LSB
+PASS atan(1/1) [radius]  HW=1.41430664  exp(double)=1.41421356  exp(quant)=1.41421356  err_dbl=0.381 LSB  err_quant=0.381 LSB
+PASS atan(1/1) [residual y]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS atan (-1.2,0.8) (extra) [angle (atan2)]  HW=2.55346680  exp(double)=2.55359005  exp(quant)=2.55354310  err_dbl=0.505 LSB  err_quant=0.313 LSB
+PASS atan (-1.2,0.8) (extra) [radius]  HW=1.44213867  exp(double)=1.44222051  exp(quant)=1.44220697  err_dbl=0.335 LSB  err_quant=0.280 LSB
+PASS atan (-1.2,0.8) (extra) [residual y]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS atan (0.5,-2) [angle (atan2)]  HW=-1.32592773  exp(double)=-1.32581766  exp(quant)=-1.32581766  err_dbl=0.451 LSB  err_quant=0.451 LSB
+PASS atan (0.5,-2) [radius]  HW=2.06152344  exp(double)=2.06155281  exp(quant)=2.06155281  err_dbl=0.120 LSB  err_quant=0.120 LSB
+PASS atan (0.5,-2) [residual y]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS atan (-1,-1) [angle (atan2)]  HW=-2.35620117  exp(double)=-2.35619449  exp(quant)=-2.35619449  err_dbl=0.027 LSB  err_quant=0.027 LSB
+PASS atan (-1,-1) [radius]  HW=1.41430664  exp(double)=1.41421356  exp(quant)=1.41421356  err_dbl=0.381 LSB  err_quant=0.381 LSB
+PASS atan (-1,-1) [residual y]  HW=0.00000000  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS atan (3,4) [angle (atan2)]  HW=0.92724609  exp(double)=0.92729522  exp(quant)=0.92729522  err_dbl=0.201 LSB  err_quant=0.201 LSB
+PASS atan (3,4) [radius]  HW=5.00000000  exp(double)=5.00000000  exp(quant)=5.00000000  err_dbl=0.000 LSB  err_quant=0.000 LSB
+PASS atan (3,4) [residual y]  HW=0.00024414  exp(double)=0.00000000  exp(quant)=0.00000000  err_dbl=1.000 LSB  err_quant=1.000 LSB
+
+--- timing ---
+Timing uses 1000 repeated calls per operation. ARM time measures the C++ math functions; PL time includes AXI-Lite register access and polling.
+Speedup is calculated from timer ticks, so it remains available even if COUNTS_PER_SECOND is not defined.
+Timer counts per second = 33333328.000
+
+TIMING: sine/cosine (1000 calls)
+  ARM software: 7993.000 timer ticks, 7.993 ticks/call, 0.240 us/call
+  PL accelerator: 84018.000 timer ticks, 84.018 ticks/call, 2.521 us/call (AXI-Lite I/O included)
+  Speedup (ARM time / PL time): 0.095x
+
+TIMING: inverse tangent and vector modulus (1000 calls)
+  ARM software: 10422.000 timer ticks, 10.422 ticks/call, 0.313 us/call
+  PL accelerator: 84085.000 timer ticks, 84.085 ticks/call, 2.523 us/call (AXI-Lite I/O included)
+  Speedup (ARM time / PL time): 0.124x
+
+TIMING: vector rotation (1000 calls)
+  ARM software: 19737.000 timer ticks, 19.737 ticks/call, 0.592 us/call
+  PL accelerator: 84280.000 timer ticks, 84.280 ticks/call, 2.528 us/call (AXI-Lite I/O included)
+  Speedup (ARM time / PL time): 0.234x
+
+--- values for Excel T7 (id, output, HW value) ---
+SC-0, x_out (cos), 1.00000000
+SC-0, y_out (sin), 0.00000000
+SC-pi, x_out (cos), -1.00000000
+SC-pi, y_out (sin), 0.00000000
+SC-X, x_out (cos), 0.54028320
+SC-X, y_out (sin), 0.84155273
+AT-1, angle (atan2), 0.78540039
+AT-1, radius, 1.41430664
+AT-X, angle (atan2), 2.55346680
+AT-X, radius, 1.44213867
+RO-pi, x_out, -2.00000000
+RO-pi, y_out, -1.00000000
+RO-X, x_out, 1.86621094
+RO-X, y_out, 1.23193359
+
+SUMMARY: checks=33, max err vs quantized input = 1.000 LSB, max err vs double input = 1.000 LSB
+ALL CHECKS PASSED (0 failures)

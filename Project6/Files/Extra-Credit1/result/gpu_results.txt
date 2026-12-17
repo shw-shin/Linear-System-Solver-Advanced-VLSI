@@ -1,0 +1,400 @@
+ELEC 522 Project 6 - GPU (CUDA) Givens QR solver
+GPU: NVIDIA GeForce RTX 4060 Laptop GPU, compute capability 8.9, 24 SMs, max threads/block 1024
+Method: 1 block, parallel Givens (Sameh-Kuck, 2N-3 steps), threads swept over 32 64 128 256 512 1024
+Timing: cudaEvent around an nIter loop (Project 1); CPU = 1 thread, std::chrono, same nIter
+nIter: 4x4 = 10000, 64x64 / 128x128 = 1000
+
+=====================================================================
+4x4 Dataset 1: official fraction sample  (N = 4, nIter = 10000, QR steps = 5)
+=====================================================================
+CPU (1 thread)
+  QR                             Performance=    3152.9918 MFlop/s, Time=   0.000084 msec, Size= 264 Flops
+  MatVec                         Performance=    6438.6318 MFlop/s, Time=   0.000005 msec, Size= 32 Flops
+  BackSub                        Performance=    1480.1110 MFlop/s, Time=   0.000011 msec, Size= 16 Flops
+  Total solve                    Performance=    4223.6361 MFlop/s, Time=   0.000074 msec, Size= 312 Flops
+  Check: max|x-x_MATLAB|= 6.833e-08, ||Ax-b||= 5.709e-08, singular= 0  -> PASS
+
+GPU Threads= 32
+  QR kernel                      Performance=      34.1460 MFlop/s, Time=   0.007732 msec, Size= 264 Flops
+  MatVec kernel                  Performance=       8.2112 MFlop/s, Time=   0.003897 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       3.2660 MFlop/s, Time=   0.004899 msec, Size= 16 Flops
+  3 kernels                      Performance=      22.6444 MFlop/s, Time=   0.013778 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9722 MFlop/s, Time=   0.078545 msec, Size= 312 Flops
+  Transfers: H2D= 0.064823 msec, D2H= 0.030847 msec, first call (H2D+kernels+D2H)= 42.057728 msec
+  Speedup vs CPU: kernels only= 0.005x, with transfers= 0.001x
+  WorkgroupSize: Threads= 32, Blocks= 1, Total Threads= 32
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+GPU Threads= 64
+  QR kernel                      Performance=      46.1598 MFlop/s, Time=   0.005719 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.7658 MFlop/s, Time=   0.002720 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.2682 MFlop/s, Time=   0.003749 msec, Size= 16 Flops
+  3 kernels                      Performance=      25.5778 MFlop/s, Time=   0.012198 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.8416 MFlop/s, Time=   0.081216 msec, Size= 312 Flops
+  Transfers: H2D= 0.065459 msec, D2H= 0.030331 msec, first call (H2D+kernels+D2H)= 0.111968 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 64, Blocks= 1, Total Threads= 64
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+GPU Threads= 128
+  QR kernel                      Performance=      46.9296 MFlop/s, Time=   0.005625 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.5875 MFlop/s, Time=   0.003022 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.1572 MFlop/s, Time=   0.003849 msec, Size= 16 Flops
+  3 kernels                      Performance=      25.0670 MFlop/s, Time=   0.012447 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.8852 MFlop/s, Time=   0.080305 msec, Size= 312 Flops
+  Transfers: H2D= 0.065586 msec, D2H= 0.031131 msec, first call (H2D+kernels+D2H)= 0.145056 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 128, Blocks= 1, Total Threads= 128
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+GPU Threads= 256
+  QR kernel                      Performance=      48.5057 MFlop/s, Time=   0.005443 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      12.2209 MFlop/s, Time=   0.002618 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.4058 MFlop/s, Time=   0.003632 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.9609 MFlop/s, Time=   0.012500 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9784 MFlop/s, Time=   0.078423 msec, Size= 312 Flops
+  Transfers: H2D= 0.066273 msec, D2H= 0.026630 msec, first call (H2D+kernels+D2H)= 0.114208 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 256, Blocks= 1, Total Threads= 256
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+GPU Threads= 512
+  QR kernel                      Performance=      45.2914 MFlop/s, Time=   0.005829 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.7773 MFlop/s, Time=   0.002969 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.2681 MFlop/s, Time=   0.003749 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.2792 MFlop/s, Time=   0.012850 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.0544 MFlop/s, Time=   0.076953 msec, Size= 312 Flops
+  Transfers: H2D= 0.063084 msec, D2H= 0.029534 msec, first call (H2D+kernels+D2H)= 0.175968 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 512, Blocks= 1, Total Threads= 512
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+GPU Threads= 1024
+  QR kernel                      Performance=      43.4729 MFlop/s, Time=   0.006073 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      12.2737 MFlop/s, Time=   0.002607 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.0231 MFlop/s, Time=   0.003977 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.2329 MFlop/s, Time=   0.012875 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.0676 MFlop/s, Time=   0.076704 msec, Size= 312 Flops
+  Transfers: H2D= 0.063008 msec, D2H= 0.030180 msec, first call (H2D+kernels+D2H)= 0.146432 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 1024, Blocks= 1, Total Threads= 1024
+  Check: max|x-x_MATLAB|= 1.650e-07, max|x_GPU-x_CPU|= 2.086e-07, ||Ax-b||= 3.644e-08, singular= 0  -> PASS
+
+=====================================================================
+4x4 Dataset 2: Linear1.m integer system scaled by 1/4  (N = 4, nIter = 10000, QR steps = 5)
+=====================================================================
+CPU (1 thread)
+  QR                             Performance=    5123.2292 MFlop/s, Time=   0.000052 msec, Size= 264 Flops
+  MatVec                         Performance=    6451.6129 MFlop/s, Time=   0.000005 msec, Size= 32 Flops
+  BackSub                        Performance=    1795.7351 MFlop/s, Time=   0.000009 msec, Size= 16 Flops
+  Total solve                    Performance=    4100.9464 MFlop/s, Time=   0.000076 msec, Size= 312 Flops
+  Check: max|x-x_MATLAB|= 3.560e-07, ||Ax-b||= 6.867e-07, singular= 0  -> PASS
+
+GPU Threads= 32
+  QR kernel                      Performance=      46.0930 MFlop/s, Time=   0.005728 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.0245 MFlop/s, Time=   0.002903 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.0217 MFlop/s, Time=   0.003978 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.3491 MFlop/s, Time=   0.012814 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9372 MFlop/s, Time=   0.079244 msec, Size= 312 Flops
+  Transfers: H2D= 0.064438 msec, D2H= 0.030397 msec, first call (H2D+kernels+D2H)= 0.117984 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 32, Blocks= 1, Total Threads= 32
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+GPU Threads= 64
+  QR kernel                      Performance=      44.2718 MFlop/s, Time=   0.005963 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.5199 MFlop/s, Time=   0.002778 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.0735 MFlop/s, Time=   0.003928 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.0167 MFlop/s, Time=   0.012991 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9829 MFlop/s, Time=   0.078335 msec, Size= 312 Flops
+  Transfers: H2D= 0.066003 msec, D2H= 0.030341 msec, first call (H2D+kernels+D2H)= 0.110912 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 64, Blocks= 1, Total Threads= 64
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+GPU Threads= 128
+  QR kernel                      Performance=      49.5822 MFlop/s, Time=   0.005324 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.9250 MFlop/s, Time=   0.002929 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.0762 MFlop/s, Time=   0.003925 msec, Size= 16 Flops
+  3 kernels                      Performance=      23.5822 MFlop/s, Time=   0.013230 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.2611 MFlop/s, Time=   0.073221 msec, Size= 312 Flops
+  Transfers: H2D= 0.064630 msec, D2H= 0.030233 msec, first call (H2D+kernels+D2H)= 0.112704 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 128, Blocks= 1, Total Threads= 128
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+GPU Threads= 256
+  QR kernel                      Performance=      44.7250 MFlop/s, Time=   0.005903 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.4410 MFlop/s, Time=   0.003065 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       3.8888 MFlop/s, Time=   0.004114 msec, Size= 16 Flops
+  3 kernels                      Performance=      25.3676 MFlop/s, Time=   0.012299 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9288 MFlop/s, Time=   0.079413 msec, Size= 312 Flops
+  Transfers: H2D= 0.064231 msec, D2H= 0.031177 msec, first call (H2D+kernels+D2H)= 0.107392 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 256, Blocks= 1, Total Threads= 256
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+GPU Threads= 512
+  QR kernel                      Performance=      44.1475 MFlop/s, Time=   0.005980 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.5535 MFlop/s, Time=   0.003032 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.1212 MFlop/s, Time=   0.003882 msec, Size= 16 Flops
+  3 kernels                      Performance=      25.4664 MFlop/s, Time=   0.012251 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9945 MFlop/s, Time=   0.078107 msec, Size= 312 Flops
+  Transfers: H2D= 0.064293 msec, D2H= 0.029837 msec, first call (H2D+kernels+D2H)= 0.159392 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 512, Blocks= 1, Total Threads= 512
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+GPU Threads= 1024
+  QR kernel                      Performance=      43.7906 MFlop/s, Time=   0.006029 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      12.3757 MFlop/s, Time=   0.002586 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       3.9334 MFlop/s, Time=   0.004068 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.9350 MFlop/s, Time=   0.012513 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9863 MFlop/s, Time=   0.078268 msec, Size= 312 Flops
+  Transfers: H2D= 0.064431 msec, D2H= 0.029939 msec, first call (H2D+kernels+D2H)= 0.112992 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 1024, Blocks= 1, Total Threads= 1024
+  Check: max|x-x_MATLAB|= 3.231e-07, max|x_GPU-x_CPU|= 2.533e-07, ||Ax-b||= 3.878e-07, singular= 0  -> PASS
+
+=====================================================================
+4x4 Dataset 3: P5 mixed-sign matrix, b = A*x_true  (N = 4, nIter = 10000, QR steps = 5)
+=====================================================================
+CPU (1 thread)
+  QR                             Performance=    5245.3805 MFlop/s, Time=   0.000050 msec, Size= 264 Flops
+  MatVec                         Performance=    6722.6891 MFlop/s, Time=   0.000005 msec, Size= 32 Flops
+  BackSub                        Performance=    1661.4746 MFlop/s, Time=   0.000010 msec, Size= 16 Flops
+  Total solve                    Performance=    4261.1308 MFlop/s, Time=   0.000073 msec, Size= 312 Flops
+  Check: max|x-x_MATLAB|= 1.192e-07, ||Ax-b||= 2.324e-07, singular= 0  -> PASS
+
+GPU Threads= 32
+  QR kernel                      Performance=      44.5018 MFlop/s, Time=   0.005932 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.9184 MFlop/s, Time=   0.002685 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.0834 MFlop/s, Time=   0.003918 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.6047 MFlop/s, Time=   0.012680 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9864 MFlop/s, Time=   0.078266 msec, Size= 312 Flops
+  Transfers: H2D= 0.064554 msec, D2H= 0.030185 msec, first call (H2D+kernels+D2H)= 0.124544 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 32, Blocks= 1, Total Threads= 32
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+GPU Threads= 64
+  QR kernel                      Performance=      44.6707 MFlop/s, Time=   0.005910 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      12.6381 MFlop/s, Time=   0.002532 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.3776 MFlop/s, Time=   0.003655 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.6457 MFlop/s, Time=   0.012659 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.0868 MFlop/s, Time=   0.076344 msec, Size= 312 Flops
+  Transfers: H2D= 0.064395 msec, D2H= 0.030617 msec, first call (H2D+kernels+D2H)= 0.113632 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 64, Blocks= 1, Total Threads= 64
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+GPU Threads= 128
+  QR kernel                      Performance=      46.9228 MFlop/s, Time=   0.005626 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      12.5933 MFlop/s, Time=   0.002541 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       3.8627 MFlop/s, Time=   0.004142 msec, Size= 16 Flops
+  3 kernels                      Performance=      23.9751 MFlop/s, Time=   0.013014 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.0346 MFlop/s, Time=   0.077330 msec, Size= 312 Flops
+  Transfers: H2D= 0.062597 msec, D2H= 0.029858 msec, first call (H2D+kernels+D2H)= 0.145120 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 128, Blocks= 1, Total Threads= 128
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+GPU Threads= 256
+  QR kernel                      Performance=      44.6352 MFlop/s, Time=   0.005915 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.1250 MFlop/s, Time=   0.002876 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.4469 MFlop/s, Time=   0.003598 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.8050 MFlop/s, Time=   0.012578 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9888 MFlop/s, Time=   0.078218 msec, Size= 312 Flops
+  Transfers: H2D= 0.061806 msec, D2H= 0.029693 msec, first call (H2D+kernels+D2H)= 0.107584 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 256, Blocks= 1, Total Threads= 256
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+GPU Threads= 512
+  QR kernel                      Performance=      41.3877 MFlop/s, Time=   0.006379 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      10.4271 MFlop/s, Time=   0.003069 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       4.1698 MFlop/s, Time=   0.003837 msec, Size= 16 Flops
+  3 kernels                      Performance=      24.0812 MFlop/s, Time=   0.012956 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       3.9120 MFlop/s, Time=   0.079754 msec, Size= 312 Flops
+  Transfers: H2D= 0.064834 msec, D2H= 0.031432 msec, first call (H2D+kernels+D2H)= 0.160800 msec
+  Speedup vs CPU: kernels only= 0.006x, with transfers= 0.001x
+  WorkgroupSize: Threads= 512, Blocks= 1, Total Threads= 512
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+GPU Threads= 1024
+  QR kernel                      Performance=      42.2567 MFlop/s, Time=   0.006248 msec, Size= 264 Flops
+  MatVec kernel                  Performance=      11.3385 MFlop/s, Time=   0.002822 msec, Size= 32 Flops
+  BackSub kernel                 Performance=       3.4981 MFlop/s, Time=   0.004574 msec, Size= 16 Flops
+  3 kernels                      Performance=      22.4459 MFlop/s, Time=   0.013900 msec, Size= 312 Flops
+  H2D+3 kernels+D2H              Performance=       4.0499 MFlop/s, Time=   0.077040 msec, Size= 312 Flops
+  Transfers: H2D= 0.063821 msec, D2H= 0.030236 msec, first call (H2D+kernels+D2H)= 0.113888 msec
+  Speedup vs CPU: kernels only= 0.005x, with transfers= 0.001x
+  WorkgroupSize: Threads= 1024, Blocks= 1, Total Threads= 1024
+  Check: max|x-x_MATLAB|= 1.192e-07, max|x_GPU-x_CPU|= 5.960e-08, ||Ax-b||= 2.823e-07, singular= 0  -> PASS
+
+=====================================================================
+64x64 random (LCG seed 586, diag += 64)  (N = 64, nIter = 1000, QR steps = 125)
+=====================================================================
+CPU (1 thread)
+  QR                             Performance=   10279.4761 MFlop/s, Time=   0.126301 msec, Size= 1298304 Flops
+  MatVec                         Performance=    8421.9184 MFlop/s, Time=   0.000973 msec, Size= 8192 Flops
+  BackSub                        Performance=    3687.7645 MFlop/s, Time=   0.001111 msec, Size= 4096 Flops
+  Total solve                    Performance=   10016.8528 MFlop/s, Time=   0.130839 msec, Size= 1310592 Flops
+  Check: max|x-x_true|= 7.544e-07, ||Ax-b||= 1.523e-04, singular= 0  -> PASS
+
+GPU Threads= 32
+  QR kernel                      Performance=     954.6605 MFlop/s, Time=   1.359964 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1350.2608 MFlop/s, Time=   0.006067 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     222.7668 MFlop/s, Time=   0.018387 msec, Size= 4096 Flops
+  3 kernels                      Performance=    1008.9943 MFlop/s, Time=   1.298909 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=     883.6608 MFlop/s, Time=   1.483139 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.066393 msec, D2H= 0.029155 msec, first call (H2D+kernels+D2H)= 2.206912 msec
+  Speedup vs CPU: kernels only= 0.101x, with transfers= 0.088x
+  WorkgroupSize: Threads= 32, Blocks= 1, Total Threads= 32
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+GPU Threads= 64
+  QR kernel                      Performance=    1865.1612 MFlop/s, Time=   0.696081 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1322.7924 MFlop/s, Time=   0.006193 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     251.8902 MFlop/s, Time=   0.016261 msec, Size= 4096 Flops
+  3 kernels                      Performance=    1821.1033 MFlop/s, Time=   0.719669 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=    1591.7694 MFlop/s, Time=   0.823355 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.067632 msec, D2H= 0.030248 msec, first call (H2D+kernels+D2H)= 0.865504 msec
+  Speedup vs CPU: kernels only= 0.182x, with transfers= 0.159x
+  WorkgroupSize: Threads= 64, Blocks= 1, Total Threads= 64
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+GPU Threads= 128
+  QR kernel                      Performance=    4261.9653 MFlop/s, Time=   0.304626 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1598.7211 MFlop/s, Time=   0.005124 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     251.1143 MFlop/s, Time=   0.016311 msec, Size= 4096 Flops
+  3 kernels                      Performance=    4023.4988 MFlop/s, Time=   0.325734 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=    3102.4902 MFlop/s, Time=   0.422432 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.066074 msec, D2H= 0.029496 msec, first call (H2D+kernels+D2H)= 0.450304 msec
+  Speedup vs CPU: kernels only= 0.402x, with transfers= 0.310x
+  WorkgroupSize: Threads= 128, Blocks= 1, Total Threads= 128
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+GPU Threads= 256
+  QR kernel                      Performance=    6932.3702 MFlop/s, Time=   0.187281 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1658.3962 MFlop/s, Time=   0.004940 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     249.1591 MFlop/s, Time=   0.016439 msec, Size= 4096 Flops
+  3 kernels                      Performance=    6288.9413 MFlop/s, Time=   0.208396 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=    4697.0833 MFlop/s, Time=   0.279023 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.064446 msec, D2H= 0.030895 msec, first call (H2D+kernels+D2H)= 0.352384 msec
+  Speedup vs CPU: kernels only= 0.628x, with transfers= 0.469x
+  WorkgroupSize: Threads= 256, Blocks= 1, Total Threads= 256
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+GPU Threads= 512
+  QR kernel                      Performance=    9419.2258 MFlop/s, Time=   0.137836 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1673.3665 MFlop/s, Time=   0.004896 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     235.4603 MFlop/s, Time=   0.017396 msec, Size= 4096 Flops
+  3 kernels                      Performance=    8199.7486 MFlop/s, Time=   0.159833 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=    5755.6029 MFlop/s, Time=   0.227707 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.066194 msec, D2H= 0.029955 msec, first call (H2D+kernels+D2H)= 0.305088 msec
+  Speedup vs CPU: kernels only= 0.819x, with transfers= 0.575x
+  WorkgroupSize: Threads= 512, Blocks= 1, Total Threads= 512
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+GPU Threads= 1024
+  QR kernel                      Performance=   10147.1399 MFlop/s, Time=   0.127948 msec, Size= 1298304 Flops
+  MatVec kernel                  Performance=    1595.8407 MFlop/s, Time=   0.005133 msec, Size= 8192 Flops
+  BackSub kernel                 Performance=     208.1707 MFlop/s, Time=   0.019676 msec, Size= 4096 Flops
+  3 kernels                      Performance=    8606.8052 MFlop/s, Time=   0.152274 msec, Size= 1310592 Flops
+  H2D+3 kernels+D2H              Performance=    5913.5177 MFlop/s, Time=   0.221626 msec, Size= 1310592 Flops
+  Transfers: H2D= 0.067754 msec, D2H= 0.031071 msec, first call (H2D+kernels+D2H)= 0.247552 msec
+  Speedup vs CPU: kernels only= 0.859x, with transfers= 0.590x
+  WorkgroupSize: Threads= 1024, Blocks= 1, Total Threads= 1024
+  Check: max|x-x_true|= 8.424e-07, max|x_GPU-x_CPU|= 9.537e-07, ||Ax-b||= 1.507e-04, singular= 0  -> PASS
+
+=====================================================================
+128x128 random (LCG seed 650, diag += 128)  (N = 128, nIter = 1000, QR steps = 253)
+=====================================================================
+CPU (1 thread)
+  QR                             Performance=    9968.6813 MFlop/s, Time=   1.046914 msec, Size= 10436352 Flops
+  MatVec                         Performance=    6269.7076 MFlop/s, Time=   0.005226 msec, Size= 32768 Flops
+  BackSub                        Performance=    3973.0346 MFlop/s, Time=   0.004124 msec, Size= 16384 Flops
+  Total solve                    Performance=    9800.3122 MFlop/s, Time=   1.069915 msec, Size= 10485504 Flops
+  Check: max|x-x_true|= 1.319e-06, ||Ax-b||= 6.058e-04, singular= 0  -> PASS
+
+GPU Threads= 32
+  QR kernel                      Performance=     781.1518 MFlop/s, Time=  13.360210 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    1852.1801 MFlop/s, Time=   0.017692 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     366.8867 MFlop/s, Time=   0.044657 msec, Size= 16384 Flops
+  3 kernels                      Performance=     789.9338 MFlop/s, Time=  13.273903 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=     778.3782 MFlop/s, Time=  13.470963 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.072235 msec, D2H= 0.031554 msec, first call (H2D+kernels+D2H)= 60.283329 msec
+  Speedup vs CPU: kernels only= 0.081x, with transfers= 0.079x
+  WorkgroupSize: Threads= 32, Blocks= 1, Total Threads= 32
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+GPU Threads= 64
+  QR kernel                      Performance=    1523.6152 MFlop/s, Time=   6.849730 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    2808.9886 MFlop/s, Time=   0.011665 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     456.9471 MFlop/s, Time=   0.035855 msec, Size= 16384 Flops
+  3 kernels                      Performance=    1520.5800 MFlop/s, Time=   6.895727 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=    1475.8197 MFlop/s, Time=   7.104868 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.072761 msec, D2H= 0.029275 msec, first call (H2D+kernels+D2H)= 7.113696 msec
+  Speedup vs CPU: kernels only= 0.155x, with transfers= 0.151x
+  WorkgroupSize: Threads= 64, Blocks= 1, Total Threads= 64
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+GPU Threads= 128
+  QR kernel                      Performance=    3311.7226 MFlop/s, Time=   3.151336 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    2285.3878 MFlop/s, Time=   0.014338 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     505.8969 MFlop/s, Time=   0.032386 msec, Size= 16384 Flops
+  3 kernels                      Performance=    3282.9793 MFlop/s, Time=   3.193899 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=    3103.3445 MFlop/s, Time=   3.378775 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.073468 msec, D2H= 0.032068 msec, first call (H2D+kernels+D2H)= 3.471072 msec
+  Speedup vs CPU: kernels only= 0.335x, with transfers= 0.317x
+  WorkgroupSize: Threads= 128, Blocks= 1, Total Threads= 128
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+GPU Threads= 256
+  QR kernel                      Performance=    5982.6931 MFlop/s, Time=   1.744424 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    3090.9569 MFlop/s, Time=   0.010601 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     499.5317 MFlop/s, Time=   0.032799 msec, Size= 16384 Flops
+  3 kernels                      Performance=    5867.3184 MFlop/s, Time=   1.787103 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=    5363.8974 MFlop/s, Time=   1.954829 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.074457 msec, D2H= 0.031202 msec, first call (H2D+kernels+D2H)= 1.980576 msec
+  Speedup vs CPU: kernels only= 0.599x, with transfers= 0.547x
+  WorkgroupSize: Threads= 256, Blocks= 1, Total Threads= 256
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+GPU Threads= 512
+  QR kernel                      Performance=   11641.1160 MFlop/s, Time=   0.896508 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    3049.9428 MFlop/s, Time=   0.010744 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     476.5286 MFlop/s, Time=   0.034382 msec, Size= 16384 Flops
+  3 kernels                      Performance=   11145.5623 MFlop/s, Time=   0.940778 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=    9904.9817 MFlop/s, Time=   1.058609 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.075166 msec, D2H= 0.033886 msec, first call (H2D+kernels+D2H)= 1.214848 msec
+  Speedup vs CPU: kernels only= 1.137x, with transfers= 1.011x
+  WorkgroupSize: Threads= 512, Blocks= 1, Total Threads= 512
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+GPU Threads= 1024
+  QR kernel                      Performance=   16209.2077 MFlop/s, Time=   0.643853 msec, Size= 10436352 Flops
+  MatVec kernel                  Performance=    3036.3863 MFlop/s, Time=   0.010792 msec, Size= 32768 Flops
+  BackSub kernel                 Performance=     427.9791 MFlop/s, Time=   0.038282 msec, Size= 16384 Flops
+  3 kernels                      Performance=   15133.7457 MFlop/s, Time=   0.692856 msec, Size= 10485504 Flops
+  H2D+3 kernels+D2H              Performance=   12978.6039 MFlop/s, Time=   0.807907 msec, Size= 10485504 Flops
+  Transfers: H2D= 0.073628 msec, D2H= 0.027338 msec, first call (H2D+kernels+D2H)= 1.038240 msec
+  Speedup vs CPU: kernels only= 1.544x, with transfers= 1.324x
+  WorkgroupSize: Threads= 1024, Blocks= 1, Total Threads= 1024
+  Check: max|x-x_true|= 1.283e-06, max|x_GPU-x_CPU|= 1.609e-06, ||Ax-b||= 5.736e-04, singular= 0  -> PASS
+
+=====================================================================
+Summary (per solve, microseconds; GPU = fastest thread count by kernel time)
+=====================================================================
+Case                                                           N          CPU  Threads  GPU kernels    GPU +xfer   Spd kern   Spd xfer
+4x4 Dataset 1: official fraction sample                        4        0.074       64       12.198       81.216     0.006x     0.001x
+4x4 Dataset 2: Linear1.m integer system scaled by 1/4          4        0.076      512       12.251       78.107     0.006x     0.001x
+4x4 Dataset 3: P5 mixed-sign matrix, b = A*x_true              4        0.073      256       12.578       78.218     0.006x     0.001x
+64x64 random (LCG seed 586, diag += 64)                       64      130.839     1024      152.274      221.626     0.859x     0.590x
+128x128 random (LCG seed 650, diag += 128)                   128     1069.915     1024      692.856      807.907     1.544x     1.324x
+
+ALL PASS
+
+C:\elec522\ss665\Project6\CudaRuntime1\x64\Release\CudaRuntime1.exe (process 35852) exited with code 0 (0x0).
+Press any key to close this window . . .

@@ -1,0 +1,400 @@
+[N=4, (4,4) No.1]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.5222 msec
+Kernel Performance= 0.0009 GFlop/s, Time= 0.1403 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0420 msec
+Total transport and kernel GPU Time sum= 0.7045 msec
+WorkgroupSize: Threads= (4,4), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (4,4) No.2]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4280 msec
+Kernel Performance= 0.0012 GFlop/s, Time= 0.1034 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0379 msec
+Total transport and kernel GPU Time sum= 0.5693 msec
+WorkgroupSize: Threads= (4,4), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (4,4) No.3]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4495 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0942 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0338 msec
+Total transport and kernel GPU Time sum= 0.5775 msec
+WorkgroupSize: Threads= (4,4), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (4,4) No.4]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.3994 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0942 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0563 msec
+Total transport and kernel GPU Time sum= 0.5499 msec
+WorkgroupSize: Threads= (4,4), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (4,4) No.5]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4127 msec
+Kernel Performance= 0.0013 GFlop/s, Time= 0.1004 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0399 msec
+Total transport and kernel GPU Time sum= 0.5530 msec
+WorkgroupSize: Threads= (4,4), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (8,8) No.1]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4270 msec
+Kernel Performance= 0.0012 GFlop/s, Time= 0.1034 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0399 msec
+Total transport and kernel GPU Time sum= 0.5704 msec
+WorkgroupSize: Threads= (8,8), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (8,8) No.2]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.5323 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0901 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0410 msec
+Total transport and kernel GPU Time sum= 0.6634 msec
+WorkgroupSize: Threads= (8,8), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (8,8) No.3]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4659 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0922 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0419 msec
+Total transport and kernel GPU Time sum= 0.5999 msec
+WorkgroupSize: Threads= (8,8), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (8,8) No.4]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.5816 msec
+Kernel Performance= 0.0013 GFlop/s, Time= 0.0983 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0473 msec
+Total transport and kernel GPU Time sum= 0.7273 msec
+WorkgroupSize: Threads= (8,8), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (8,8) No.5]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.6676 msec
+Kernel Performance= 0.0012 GFlop/s, Time= 0.1047 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0330 msec
+Total transport and kernel GPU Time sum= 0.8053 msec
+WorkgroupSize: Threads= (8,8), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (16,16) No.1]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4219 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0932 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0402 msec
+Total transport and kernel GPU Time sum= 0.5552 msec
+WorkgroupSize: Threads= (16,16), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (16,16) No.2]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4290 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0930 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0338 msec
+Total transport and kernel GPU Time sum= 0.5558 msec
+WorkgroupSize: Threads= (16,16), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (16,16) No.3]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4874 msec
+Kernel Performance= 0.0015 GFlop/s, Time= 0.0881 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0379 msec
+Total transport and kernel GPU Time sum= 0.6133 msec
+WorkgroupSize: Threads= (16,16), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (16,16) No.4]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4884 msec
+Kernel Performance= 0.0010 GFlop/s, Time= 0.1290 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0511 msec
+Total transport and kernel GPU Time sum= 0.6686 msec
+WorkgroupSize: Threads= (16,16), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (16,16) No.5]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4178 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0942 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0389 msec
+Total transport and kernel GPU Time sum= 0.5509 msec
+WorkgroupSize: Threads= (16,16), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (32,32) No.1]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4639 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0922 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0328 msec
+Total transport and kernel GPU Time sum= 0.5888 msec
+WorkgroupSize: Threads= (32,32), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (32,32) No.2]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.3727 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0940 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0338 msec
+Total transport and kernel GPU Time sum= 0.5005 msec
+WorkgroupSize: Threads= (32,32), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (32,32) No.3]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.3973 msec
+Kernel Performance= 0.0014 GFlop/s, Time= 0.0891 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0337 msec
+Total transport and kernel GPU Time sum= 0.5201 msec
+WorkgroupSize: Threads= (32,32), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (32,32) No.4]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4055 msec
+Kernel Performance= 0.0015 GFlop/s, Time= 0.0870 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0369 msec
+Total transport and kernel GPU Time sum= 0.5294 msec
+WorkgroupSize: Threads= (32,32), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=4, (32,32) No.5]
+Matrix multiplication size. Matrix result c is 4 x 4.
+Transport time a, b data to GPU Time= 0.4884 msec
+Kernel Performance= 0.0011 GFlop/s, Time= 0.1217 msec, Size= 128 Ops
+Transport time c result from GPU Time= 0.0492 msec
+Total transport and kernel GPU Time sum= 0.6593 msec
+WorkgroupSize: Threads= (32,32), Blocks= (1,1)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (4,4) No.1]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.0337 msec
+Kernel Performance= 11.9053 GFlop/s, Time= 180.3806 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 1.4612 msec
+Total transport and kernel GPU Time sum= 183.8756 msec
+WorkgroupSize: Threads= (4,4), Blocks= (256,256)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (4,4) No.2]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.2257 msec
+Kernel Performance= 12.0510 GFlop/s, Time= 178.2002 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 1.2916 msec
+Total transport and kernel GPU Time sum= 181.7175 msec
+WorkgroupSize: Threads= (4,4), Blocks= (256,256)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (4,4) No.3]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.3321 msec
+Kernel Performance= 11.9044 GFlop/s, Time= 180.3941 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.9378 msec
+Total transport and kernel GPU Time sum= 183.6640 msec
+WorkgroupSize: Threads= (4,4), Blocks= (256,256)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (4,4) No.4]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.1131 msec
+Kernel Performance= 12.1401 GFlop/s, Time= 176.8921 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.8462 msec
+Total transport and kernel GPU Time sum= 179.8514 msec
+WorkgroupSize: Threads= (4,4), Blocks= (256,256)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (4,4) No.5]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.9977 msec
+Kernel Performance= 12.0108 GFlop/s, Time= 178.7966 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 1.2509 msec
+Total transport and kernel GPU Time sum= 182.0453 msec
+WorkgroupSize: Threads= (4,4), Blocks= (256,256)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (8,8) No.1]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8496 msec
+Kernel Performance= 46.7108 GFlop/s, Time= 45.9740 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.7210 msec
+Total transport and kernel GPU Time sum= 48.5446 msec
+WorkgroupSize: Threads= (8,8), Blocks= (128,128)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (8,8) No.2]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.0670 msec
+Kernel Performance= 46.7198 GFlop/s, Time= 45.9652 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.7922 msec
+Total transport and kernel GPU Time sum= 48.8244 msec
+WorkgroupSize: Threads= (8,8), Blocks= (128,128)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (8,8) No.3]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.1849 msec
+Kernel Performance= 46.7473 GFlop/s, Time= 45.9381 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.8616 msec
+Total transport and kernel GPU Time sum= 48.9846 msec
+WorkgroupSize: Threads= (8,8), Blocks= (128,128)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (8,8) No.4]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8344 msec
+Kernel Performance= 46.7994 GFlop/s, Time= 45.8870 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.8026 msec
+Total transport and kernel GPU Time sum= 48.5241 msec
+WorkgroupSize: Threads= (8,8), Blocks= (128,128)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (8,8) No.5]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.1333 msec
+Kernel Performance= 46.6702 GFlop/s, Time= 46.0140 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6619 msec
+Total transport and kernel GPU Time sum= 48.8092 msec
+WorkgroupSize: Threads= (8,8), Blocks= (128,128)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (16,16) No.1]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8456 msec
+Kernel Performance= 46.7857 GFlop/s, Time= 45.9004 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6788 msec
+Total transport and kernel GPU Time sum= 48.4249 msec
+WorkgroupSize: Threads= (16,16), Blocks= (64,64)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (16,16) No.2]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8912 msec
+Kernel Performance= 46.7693 GFlop/s, Time= 45.9165 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.8900 msec
+Total transport and kernel GPU Time sum= 48.6977 msec
+WorkgroupSize: Threads= (16,16), Blocks= (64,64)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (16,16) No.3]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8386 msec
+Kernel Performance= 46.7777 GFlop/s, Time= 45.9083 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6448 msec
+Total transport and kernel GPU Time sum= 48.3917 msec
+WorkgroupSize: Threads= (16,16), Blocks= (64,64)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (16,16) No.4]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8537 msec
+Kernel Performance= 46.7658 GFlop/s, Time= 45.9200 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6505 msec
+Total transport and kernel GPU Time sum= 48.4242 msec
+WorkgroupSize: Threads= (16,16), Blocks= (64,64)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (16,16) No.5]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.0060 msec
+Kernel Performance= 46.7636 GFlop/s, Time= 45.9221 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.7393 msec
+Total transport and kernel GPU Time sum= 48.6674 msec
+WorkgroupSize: Threads= (16,16), Blocks= (64,64)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (32,32) No.1]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8584 msec
+Kernel Performance= 31.5951 GFlop/s, Time= 67.9689 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.7156 msec
+Total transport and kernel GPU Time sum= 70.5429 msec
+WorkgroupSize: Threads= (32,32), Blocks= (32,32)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (32,32) No.2]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8860 msec
+Kernel Performance= 31.6119 GFlop/s, Time= 67.9329 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6322 msec
+Total transport and kernel GPU Time sum= 70.4511 msec
+WorkgroupSize: Threads= (32,32), Blocks= (32,32)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (32,32) No.3]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 1.8439 msec
+Kernel Performance= 31.6107 GFlop/s, Time= 67.9352 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 1.7829 msec
+Total transport and kernel GPU Time sum= 71.5620 msec
+WorkgroupSize: Threads= (32,32), Blocks= (32,32)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (32,32) No.4]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.1765 msec
+Kernel Performance= 31.5920 GFlop/s, Time= 67.9755 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 1.0419 msec
+Total transport and kernel GPU Time sum= 71.1939 msec
+WorkgroupSize: Threads= (32,32), Blocks= (32,32)
+
+Matrix multiplication completed successfully.
+=============================================================================
+[N=1024, (32,32) No.5]
+Matrix multiplication size. Matrix result c is 1024 x 1024.
+Transport time a, b data to GPU Time= 2.1144 msec
+Kernel Performance= 31.5919 GFlop/s, Time= 67.9758 msec, Size= 2147483648 Ops
+Transport time c result from GPU Time= 0.6571 msec
+Total transport and kernel GPU Time sum= 70.7473 msec
+WorkgroupSize: Threads= (32,32), Blocks= (32,32)
+
+Matrix multiplication completed successfully.
+=============================================================================

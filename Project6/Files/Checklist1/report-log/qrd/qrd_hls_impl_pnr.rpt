@@ -1,0 +1,876 @@
+================================================================
+== Vivado Place & Route Results
+================================================================
++ General Information:
+    * Date:            Fri Dec 04 01:40:05 -0600 2026
+    * Version:         2024.2 (Build 5238294 on Nov  8 2024)
+    * Project:         p6_qrd
+    * Solution:        hls (Vivado IP Flow Target)
+    * Product family:  zynquplus
+    * Target device:   xczu3eg-sfvc784-2-e
+
+
+================================================================
+== Run Constraints & Options
+================================================================
++ Design Constraints & Options:
+    * Place & Route target clock:  10 ns
+    * C-Synthesis target clock:    10 ns
+    * C-Synthesis uncertainty:     2 ns
+
++ RTL Synthesis Options:
+    * config_export -vivado_synth_strategy:     default
+    * config_export -vivado_synth_design_args:  -directive sdx_optimization_effort_high
+
++ Place & Route Options:
+    * config_export -vivado_impl_strategy:  default
+    * config_export -vivado_phys_opt:       auto
+
++ Reporting Options:
+    * config_export -vivado_report_level:      2
+    * config_export -vivado_max_timing_paths:  10
+
+
+================================================================
+== Place & Route Resource Summary
+================================================================
+LUT:              32018
+FF:               10768
+DSP:              0
+BRAM:             3
+URAM:             0
+SRL:              271
+
+
+================================================================
+== Place & Route Timing Summary
+================================================================
+* Timing was met
++----------------+-------------+
+| Timing         | Period (ns) |
++----------------+-------------+
+| Target         | 10.000      |
+| Post-Synthesis | 6.107       |
+| Post-Route     | 7.536       |
++----------------+-------------+
+
+
+================================================================
+== Place & Route Resources
+================================================================
++--------------------------------------------------------------------+-------+-------+-----+------+------+-----+--------+------+---------+----------+--------+
+| Name                                                               | LUT   | FF    | DSP | BRAM | URAM | SRL | Pragma | Impl | Latency | Variable | Source |
++--------------------------------------------------------------------+-------+-------+-----+------+------+-----+--------+------+---------+----------+--------+
+| inst                                                               | 32018 | 10768 |     | 3    |      |     |        |      |         |          |        |
+|   (inst)                                                           | 13    | 1244  |     |      |      |     |        |      |         |          |        |
+|   CTRL_s_axi_U                                                     | 242   | 277   |     |      |      |     |        |      |         |          |        |
+|   data_m_axi_U                                                     | 469   | 727   |     | 1    |      |     |        |      |         |          |        |
+|   grp_cordic_fixed_core_fu_2114                                    | 1807  | 294   |     |      |      |     |        |      |         |          |        |
+|   grp_p6_qrd_Pipeline_VITIS_LOOP_168_1_fu_377                      | 899   | 544   |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_qrd_Pipeline_VITIS_LOOP_168_1_fu_377)                  | 167   | 442   |     |      |      |     |        |      |         |          |        |
+|     fpext_32ns_64_2_no_dsp_1_U1                                    | 720   | 100   |     |      |      |     |        |      |         |          |        |
+|   grp_p6_qrd_Pipeline_VITIS_LOOP_175_2_VITIS_LOOP_176_3_fu_401     | 48    | 29    |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_qrd_Pipeline_VITIS_LOOP_175_2_VITIS_LOOP_176_3_fu_401) | 15    | 27    |     |      |      |     |        |      |         |          |        |
+|     flow_control_loop_pipe_sequential_init_U                       | 33    | 2     |     |      |      |     |        |      |         |          |        |
+|   grp_p6_qrd_Pipeline_VITIS_LOOP_208_4_fu_629                      | 548   | 72    |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_qrd_Pipeline_VITIS_LOOP_208_4_fu_629)                  | 14    | 70    |     |      |      |     |        |      |         |          |        |
+|     flow_control_loop_pipe_sequential_init_U                       | 535   | 2     |     |      |      |     |        |      |         |          |        |
+|   grp_p6_qrd_Pipeline_VITIS_LOOP_53_1_VITIS_LOOP_54_2_fu_421       | 496   | 269   |     |      |      |     |        |      |         |          |        |
+|     (grp_p6_qrd_Pipeline_VITIS_LOOP_53_1_VITIS_LOOP_54_2_fu_421)   | 464   | 267   |     |      |      |     |        |      |         |          |        |
+|     flow_control_loop_pipe_sequential_init_U                       | 32    | 2     |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457            | 5339  | 1394  |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457)        | 63    | 475   |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_1040                                  | 1784  | 295   |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_r_rotation_pe_0_s_fu_318        | 197   | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_r_rotation_pe_1_s_fu_325        | 1740  | 275   |     |      |      |     |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_atsa_r_rotation_pe_1_s_fu_325)    | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|       grp_cordic_fixed_core_fu_32                                  | 1737  | 238   |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_r_rotation_pe_2_s_fu_332        | 1524  | 259   |     |      |      |     |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_atsa_r_rotation_pe_2_s_fu_332)    | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|       grp_cordic_fixed_core_fu_32                                  | 1521  | 222   |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_vectoring_pe_0_s_fu_312         | 51    | 53    |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_pivot_token_1_s_fu_557            | 3826  | 1041  |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_pivot_token_1_s_fu_557)        | 189   | 382   |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_664                                   | 1783  | 294   |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_r_rotation_pe_3_s_fu_222        | 198   | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_r_rotation_pe_4_s_fu_229        | 1605  | 275   |     |      |      |     |        |      |         |          |        |
+|       (grp_p_anonymous_namespace_atsa_r_rotation_pe_4_s_fu_229)    | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|       grp_cordic_fixed_core_fu_32                                  | 1602  | 238   |     |      |      |     |        |      |         |          |        |
+|     grp_p_anonymous_namespace_atsa_vectoring_pe_1_s_fu_216         | 51    | 53    |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_0_s_fu_588          | 21    | 37    |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_10_s_fu_515         | 1456  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_10_s_fu_515)     | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1453  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_11_s_fu_522         | 1454  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_11_s_fu_522)     | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1451  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_1_s_fu_595          | 1756  | 260   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_1_s_fu_595)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1753  | 223   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_2_s_fu_602          | 1415  | 244   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_2_s_fu_602)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1412  | 207   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_3_s_fu_609          | 1416  | 244   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_3_s_fu_609)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1413  | 207   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_4_s_fu_529          | 1449  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_4_s_fu_529)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1446  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_5_s_fu_536          | 1909  | 275   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_5_s_fu_536)      | 5     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1904  | 238   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_6_s_fu_543          | 1449  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_6_s_fu_543)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1446  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_7_s_fu_550          | 1449  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_7_s_fu_550)      | 3     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1446  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_8_s_fu_501          | 1458  | 259   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_8_s_fu_501)      | 5     | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1453  | 222   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_q_rotation_pe_9_s_fu_508          | 1931  | 275   |     |      |      |     |        |      |         |          |        |
+|     (grp_p_anonymous_namespace_atsa_q_rotation_pe_9_s_fu_508)      | 13    | 37    |     |      |      |     |        |      |         |          |        |
+|     grp_cordic_fixed_core_fu_32                                    | 1918  | 238   |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_r_rotation_pe_5_s_fu_622          | 21    | 37    |     |      |      |     |        |      |         |          |        |
+|   grp_p_anonymous_namespace_atsa_vectoring_pe_2_s_fu_616           | 48    | 53    |     |      |      |     |        |      |         |          |        |
+|   qmem_m_axi_U                                                     | 596   | 949   |     | 1    |      |     |        |      |         |          |        |
+|   rmem_m_axi_U                                                     | 659   | 949   |     | 1    |      |     |        |      |         |          |        |
++--------------------------------------------------------------------+-------+-------+-----+------+------+-----+--------+------+---------+----------+--------+
+
+
+================================================================
+== Place & Route Fail Fast
+================================================================
++-----------------------------------------------------------+-----------+--------+--------+
+| Criteria                                                  | Guideline | Actual | Status |
++-----------------------------------------------------------+-----------+--------+--------+
+| LUT                                                       | 70%       | 45.38% | OK     |
+| FD                                                        | 50%       | 7.63%  | OK     |
+| LUTRAM+SRL                                                | 25%       | 0.94%  | OK     |
+| CARRY8                                                    | 25%       | 36.76% | REVIEW |
+| MUXF7                                                     | 15%       | 0.01%  | OK     |
+| DSP                                                       | 80%       | 0.00%  | OK     |
+| RAMB/FIFO                                                 | 80%       | 0.69%  | OK     |
+| DSP+RAMB+URAM (Avg)                                       | 70%       | 0.69%  | OK     |
+| BUFGCE* + BUFGCTRL                                        | 24        | 0      | OK     |
+| DONT_TOUCH (cells/nets)                                   | 0         | 0      | OK     |
+| MARK_DEBUG (nets)                                         | 0         | 0      | OK     |
+| Control Sets                                              | 1323      | 205    | OK     |
+| Average Fanout for modules > 100k cells                   | 4         | 2.68   | OK     |
+| Max Average Fanout for modules > 100k cells               | 4         | 0      | OK     |
+| Non-FD high fanout nets > 10k loads                       | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| TIMING-6 (No common primary clock between related clocks) | 0         | 0      | OK     |
+| TIMING-7 (No common node between related clocks)          | 0         | 0      | OK     |
+| TIMING-8 (No common period between related clocks)        | 0         | 0      | OK     |
+| TIMING-14 (LUT on the clock tree)                         | 0         | 0      | OK     |
+| TIMING-35 (No common node in paths with the same clock)   | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+| Number of paths above max LUT budgeting (0.300ns)         | 0         | 0      | OK     |
+| Number of paths above max Net budgeting (0.208ns)         | 0         | 0      | OK     |
++-----------------------------------------------------------+-----------+--------+--------+
+
+
+================================================================
+== Place & Route Timing Paths
+================================================================
+* Timing was met
++-------+-------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+| Path  | SLACK | STARTPOINT PIN                                                                                                | ENDPOINT PIN                                                                                                     | LOGIC LEVELS | MAX FANOUT | DATAPATH DELAY | DATAPATH LOGIC | DATAPATH NET |
+|       |       |                                                                                                               |                                                                                                                  |              |            |                |          DELAY |        DELAY |
++-------+-------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+| Path1 | 2.464 | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]/C                                                       | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]/D                                                       |           25 |         89 |          7.518 |          2.666 |        4.852 |
+| Path2 | 2.575 | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]/C | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]/D |           25 |         89 |          7.405 |          2.495 |        4.910 |
+| Path3 | 2.873 | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]/C                                                       | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]/D                                                        |           23 |         89 |          7.107 |          2.632 |        4.475 |
+| Path4 | 2.881 | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]/C                                                       | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]/D                                                        |           23 |         89 |          7.099 |          2.625 |        4.474 |
+| Path5 | 2.893 | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]/C                                                       | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]/D                                                        |           23 |         89 |          7.087 |          2.612 |        4.475 |
++-------+-------+---------------------------------------------------------------------------------------------------------------+------------------------------------------------------------------------------------------------------------------+--------------+------------+----------------+----------------+--------------+
+
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | Path1 Cells                                                                                                       | Primitive Type    |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_12                                                           | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_3                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_2                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_2                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_15                                                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_1                                                            | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[16]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716[0]_i_1__15                                                      | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]                                                          | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]       | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_5                    | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___68_i_2                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___58_i_3                    | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_34                   | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_6                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_5                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_1                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39                        | CLB.LUT.LUT5      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___47_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___48_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___41_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_10                   | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___89_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___86_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_10                   | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_3                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/next_y_3_reg_3710_reg[8]_i_2  | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699[8]_i_10         | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[8]_i_1      | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[16]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[21]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716[0]_i_1__1 | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]    | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]                                                           | REGISTER.SDR.FDRE |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | Path2 Cells                                                                                                       | Primitive Type    |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_12                                                           | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_3                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_2                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_2                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_15                                                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_1                                                            | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[16]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716[0]_i_1__15                                                      | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]                                                          | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]       | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_5                    | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___68_i_2                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___58_i_3                    | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_34                   | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_6                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_5                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_1                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39                        | CLB.LUT.LUT5      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___47_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___48_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___41_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_10                   | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___89_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___86_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_10                   | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_3                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/next_y_3_reg_3710_reg[8]_i_2  | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699[8]_i_10         | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[8]_i_1      | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[16]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[21]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716[0]_i_1__1 | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]    | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]                                                           | REGISTER.SDR.FDRE |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | Path3 Cells                                                                                                       | Primitive Type    |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_12                                                           | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_3                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_2                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_2                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_15                                                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_1                                                            | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[16]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716[0]_i_1__15                                                      | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]                                                          | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]       | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_5                    | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___68_i_2                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___58_i_3                    | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_34                   | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_6                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_5                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_1                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39                        | CLB.LUT.LUT5      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___47_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___48_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___41_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_10                   | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___89_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___86_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_10                   | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_3                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/next_y_3_reg_3710_reg[8]_i_2  | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699[8]_i_10         | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[8]_i_1      | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[16]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[21]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716[0]_i_1__1 | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]    | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]                                                           | REGISTER.SDR.FDRE |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | Path4 Cells                                                                                                       | Primitive Type    |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_12                                                           | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_3                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_2                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_2                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_15                                                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_1                                                            | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[16]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716[0]_i_1__15                                                      | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]                                                          | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]       | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_5                    | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___68_i_2                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___58_i_3                    | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_34                   | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_6                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_5                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_1                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39                        | CLB.LUT.LUT5      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___47_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___48_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___41_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_10                   | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___89_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___86_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_10                   | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_3                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/next_y_3_reg_3710_reg[8]_i_2  | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699[8]_i_10         | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[8]_i_1      | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[16]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[21]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716[0]_i_1__1 | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]    | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]                                                           | REGISTER.SDR.FDRE |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | Path5 Cells                                                                                                       | Primitive Type    |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_12                                                           | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_3                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_2                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_2                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_15                                                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_1                                                            | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[16]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_1                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716[0]_i_1__15                                                      | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/positive_4_reg_3716_reg[0]                                                          | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/theta_in_int_reg_reg[1]       | REGISTER.SDR.FDRE |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_5                    | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___67_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___68_i_2                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___58_i_3                    | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_34                   | CLB.LUT.LUT2      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_6                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_5                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39_i_1                    | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___39                        | CLB.LUT.LUT5      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___47_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___48_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___41_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_10                   | CLB.LUT.LUT6      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___89_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___86_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___83_i_2                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_10                   | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_3                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/next_y_3_reg_3710_reg[8]_i_2  | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/i___92_i_1                    | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699[8]_i_10         | CLB.LUT.LUT4      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[8]_i_1      | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[16]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/z_10_reg_3699_reg[21]_i_1     | CLB.CARRY.CARRY8  |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716[0]_i_1__1 | CLB.LUT.LUT3      |
+    | grp_p_anonymous_namespace_atsa_pivot_token_0_s_fu_457/grp_cordic_fixed_core_fu_1040/positive_4_reg_3716_reg[0]    | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[23]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[21]                                                           | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/theta_in_int_reg_reg[2]                                                             | REGISTER.SDR.FDRE |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_97                                                               | CLB.LUT.LUT2      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_49                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_58                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/negate_result_reg_3693_pp0_iter1_reg_reg[0]_srl2_i_37                               | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_55                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_28                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_38                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_47                                                               | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[8]_i_17                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_28                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_27                                                          | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[8]_i_16                                                               | CLB.LUT.LUT6      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_36                                                           | CLB.LUT.LUT5      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_13                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_11                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_11                                                      | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699[21]_i_26                                                              | CLB.LUT.LUT4      |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_3                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/z_10_reg_3699_reg[21]_i_2                                                           | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710[3]_i_2__1                                                         | CLB.LUT.LUT3      |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[3]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[8]_i_1                                                        | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[16]_i_1                                                       | CLB.CARRY.CARRY8  |
+    | grp_cordic_fixed_core_fu_2114/next_y_3_reg_3710_reg[22]                                                           | REGISTER.SDR.FDRE |
+    +-------------------------------------------------------------------------------------------------------------------+-------------------+
+
+
+================================================================
+== Place & Route Vivado Reports
+================================================================
++--------------------------+----------------------------------------------------------------+
+| Report Type              | Report Location                                                |
++--------------------------+----------------------------------------------------------------+
+| design_analysis          | impl/verilog/report/p6_qrd_design_analysis_routed.rpt          |
+| failfast                 | impl/verilog/report/p6_qrd_failfast_routed.rpt                 |
+| power                    | impl/verilog/report/p6_qrd_power_routed.rpt                    |
+| status                   | impl/verilog/report/p6_qrd_status_routed.rpt                   |
+| timing                   | impl/verilog/report/p6_qrd_timing_routed.rpt                   |
+| timing_paths             | impl/verilog/report/p6_qrd_timing_paths_routed.rpt             |
+| utilization              | impl/verilog/report/p6_qrd_utilization_routed.rpt              |
+| utilization_hierarchical | impl/verilog/report/p6_qrd_utilization_hierarchical_routed.rpt |
++--------------------------+----------------------------------------------------------------+
+
+

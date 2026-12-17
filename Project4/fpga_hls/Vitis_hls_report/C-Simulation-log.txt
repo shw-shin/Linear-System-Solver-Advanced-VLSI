@@ -1,0 +1,253 @@
+ --------------------------------------------------------------------------------
+ --------------------------------------------------------------------------------
+ vitis-run.bat --mode hls --csim --config C:\elec522\ss665\Project4\cordic_11_fixed\hls_component\hls_config.cfg --work_dir cordic_fixed
+ ****** vitis-run v2024.2 (64-bit)
+   **** Start of session at: Thu Oct 29 19:52:11 2026
+     ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+     ** Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+   **** HLS Build v2024.2 5238294
+ INFO: [HLS 200-2005] Using work_dir C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/cordic_fixed 
+ INFO: [HLS 200-1505] Using default flow_target 'vivado'
+ Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+ INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed.cpp' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(8)
+ INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed.cpp' to the project
+ INFO: [HLS 200-1465] Applying ini 'syn.file=C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed.h' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(9)
+ INFO: [HLS 200-10] Adding design file 'C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed.h' to the project
+ INFO: [HLS 200-1465] Applying ini 'tb.file=C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed_tb.cpp' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(10)
+ INFO: [HLS 200-10] Adding test bench file 'C:/elec522/ss665/Project4/cordic_11_fixed/fpga_hls/cordic_fixed_tb.cpp' to the project
+ INFO: [HLS 200-1465] Applying ini 'tb.cflags=-D HW_COSIM' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(11)
+ INFO: [HLS 200-1465] Applying ini 'syn.top=cordic_fixed' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(7)
+ INFO: [HLS 200-1465] Applying ini 'flow_target=vivado' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(4)
+ INFO: [HLS 200-1505] Using flow_target 'vivado'
+ Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2024.2%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+ INFO: [HLS 200-1465] Applying ini 'part=xczu3eg-sfvc784-2-e' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(1)
+ INFO: [HLS 200-1611] Setting target device to 'xczu3eg-sfvc784-2-e'
+ INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+ INFO: [HLS 200-1465] Applying ini 'clock_uncertainty=2ns' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(13)
+ INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 2ns.
+ INFO: [HLS 200-1465] Applying ini 'csim.clean=1' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(14)
+ INFO: [HLS 200-1465] Applying ini 'csim.code_analyzer=1' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(15)
+ INFO: [HLS 200-1465] Applying ini 'package.output.format=ip_catalog' from C:/elec522/ss665/Project4/cordic_11_fixed/hls_component/hls_config.cfg(5)
+ INFO: [SIM 211-200] Executing Code Analyzer instead of classic HLS C simulation
+ INFO: [SIM 211-200] Cleaning
+ slxcmd:0:0: info: [ Cleaned build and execution files ]
+ INFO: [HLS 211-200] Compiling source code ../fpga_hls/cordic_fixed.cpp as hardware code with instrumentation
+ INFO: [HLS 211-200] Compiling source code ../fpga_hls/cordic_fixed.cpp as test bench code with instrumentation
+ INFO: [HLS 211-200] Linking hardware code
+ INFO: [HLS 211-200] Linking executable
+ INFO: [HLS 211-200] Computing HLS IR Information
+ INFO: [SIM 211-200] Running executable
+ guard_bits=6, internal_frac_bits=18, K16=6.07252935e-01, shift-add K=0.6072540283203125, coefficient_error=1.09321717e-06
+ INPUT scale correction runtime input: input=-7.99975586e+00
+ PASS runtime input shift-add vs rounded K16: expected=-4.85791016e+00, actual=-4.85791016e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=-4.85787523e+00, actual=-4.85791016e+00, abs_error=3.49305360e-05, err_lsb=1.43075475e-01
+ INPUT scale correction runtime input: input=-5.50000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=-3.33984375e+00, actual=-3.33984375e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=-3.33989114e+00, actual=-3.33984375e+00, abs_error=4.73930673e-05, err_lsb=1.94122004e-01
+ INPUT scale correction runtime input: input=-2.50000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=-1.51806641e+00, actual=-1.51806641e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=-1.51813234e+00, actual=-1.51806641e+00, abs_error=6.59315078e-05, err_lsb=2.70055456e-01
+ INPUT scale correction runtime input: input=-1.00000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=-6.07177734e-01, actual=-6.07177734e-01, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=-6.07252935e-01, actual=-6.07177734e-01, abs_error=7.52007281e-05, err_lsb=3.08022182e-01
+ INPUT scale correction runtime input: input=-5.00000000e-01
+ PASS runtime input shift-add vs rounded K16: expected=-3.03710938e-01, actual=-3.03710938e-01, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=-3.03626468e-01, actual=-3.03710938e-01, abs_error=8.44699484e-05, err_lsb=3.45988909e-01
+ INPUT scale correction runtime input: input=0.00000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT scale correction runtime input: input=5.00000000e-01
+ PASS runtime input shift-add vs rounded K16: expected=3.03710938e-01, actual=3.03710938e-01, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=3.03626468e-01, actual=3.03710938e-01, abs_error=8.44699484e-05, err_lsb=3.45988909e-01
+ INPUT scale correction runtime input: input=1.00000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=6.07177734e-01, actual=6.07177734e-01, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=6.07252935e-01, actual=6.07177734e-01, abs_error=7.52007281e-05, err_lsb=3.08022182e-01
+ INPUT scale correction runtime input: input=2.50000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=1.51806641e+00, actual=1.51806641e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=1.51813234e+00, actual=1.51806641e+00, abs_error=6.59315078e-05, err_lsb=2.70055456e-01
+ INPUT scale correction runtime input: input=5.50000000e+00
+ PASS runtime input shift-add vs rounded K16: expected=3.33984375e+00, actual=3.33984375e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=3.33989114e+00, actual=3.33984375e+00, abs_error=4.73930673e-05, err_lsb=1.94122004e-01
+ INPUT scale correction runtime input: input=7.99975586e+00
+ PASS runtime input shift-add vs rounded K16: expected=4.85791016e+00, actual=4.85791016e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS runtime input shift-add vs K16 reference: expected=4.85787523e+00, actual=4.85791016e+00, abs_error=3.49305360e-05, err_lsb=1.43075475e-01
+ INPUT rotate (1,0) by 0: x=1.00000000e+00, y=0.00000000e+00, theta=0.00000000e+00, theta_fixed=0.00000000e+00
+ PASS rotate (1,0) by 0 x: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS rotate (1,0) by 0 y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS rotate (1,0) by 0 residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT rotate (1,0) by pi: x=1.00000000e+00, y=0.00000000e+00, theta=3.14159265e+00, theta_fixed=3.14160156e+00
+ PASS rotate (1,0) by pi x: expected=-1.00000000e+00, actual=-1.00000000e+00, abs_error=3.96843669e-11, err_lsb=1.62547167e-07
+ PASS rotate (1,0) by pi y: expected=-8.90891021e-06, actual=0.00000000e+00, abs_error=8.90891021e-06, err_lsb=3.64908962e-02
+ PASS rotate (1,0) by pi residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT rotate (2,1) by pi: x=2.00000000e+00, y=1.00000000e+00, theta=3.14159265e+00, theta_fixed=3.14160156e+00
+ PASS rotate (2,1) by pi x: expected=-1.99999109e+00, actual=-2.00000000e+00, abs_error=8.90898958e-06, err_lsb=3.64912213e-02
+ PASS rotate (2,1) by pi y: expected=-1.00001782e+00, actual=-1.00000000e+00, abs_error=1.78177807e-05, err_lsb=7.29816299e-02
+ PASS rotate (2,1) by pi residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT general vector, positive angle: x=2.00000000e+00, y=-1.00000000e+00, theta=1.04719755e+00, theta_fixed=1.04711914e+00
+ PASS general vector, positive angle x: expected=1.86612200e+00, actual=1.86621094e+00, abs_error=8.89336440e-05, err_lsb=3.64272206e-01
+ PASS general vector, positive angle y: expected=1.23190449e+00, actual=1.23193359e+00, abs_error=2.91060870e-05, err_lsb=1.19218532e-01
+ PASS general vector, positive angle residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT general vector, negative angle: x=-1.00000000e+00, y=2.00000000e+00, theta=-2.35619449e+00, theta_fixed=-2.35620117e+00
+ PASS general vector, negative angle x: expected=2.12131562e+00, actual=2.12133789e+00, abs_error=2.22717758e-05, err_lsb=9.12251938e-02
+ PASS general vector, negative angle y: expected=-7.07120955e-01, actual=-7.07031250e-01, abs_error=8.97051601e-05, err_lsb=3.67432336e-01
+ PASS general vector, negative angle residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary - 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=-1.57104492e+00, theta_fixed=-1.57104492e+00
+ PASS boundary - 1 LSB x: expected=-2.50186439e-01, actual=-2.50244141e-01, abs_error=5.77020418e-05, err_lsb=2.36347563e-01
+ PASS boundary - 1 LSB y: expected=-7.49937828e-01, actual=-7.50000000e-01, abs_error=6.21719442e-05, err_lsb=2.54656283e-01
+ PASS boundary - 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary exact: x=7.50000000e-01, y=-2.50000000e-01, theta=-1.57080078e+00, theta_fixed=-1.57080078e+00
+ PASS boundary exact x: expected=-2.50003341e-01, actual=-2.50000000e-01, abs_error=3.34083885e-06, err_lsb=1.36840759e-02
+ PASS boundary exact y: expected=-7.49998886e-01, actual=-7.50000000e-01, abs_error=1.11362122e-06, err_lsb=4.56139250e-03
+ PASS boundary exact residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary + 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=-1.57055664e+00, theta_fixed=-1.57055664e+00
+ PASS boundary + 1 LSB x: expected=-2.49820228e-01, actual=-2.49755859e-01, abs_error=6.43688181e-05, err_lsb=2.63654679e-01
+ PASS boundary + 1 LSB y: expected=-7.50059900e-01, actual=-7.50000000e-01, abs_error=5.98999984e-05, err_lsb=2.45350393e-01
+ PASS boundary + 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary - 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=1.57055664e+00, theta_fixed=1.57055664e+00
+ PASS boundary - 1 LSB x: expected=2.50179757e-01, actual=2.50244141e-01, abs_error=6.43831805e-05, err_lsb=2.63713507e-01
+ PASS boundary - 1 LSB y: expected=7.49940057e-01, actual=7.50000000e-01, abs_error=5.99430854e-05, err_lsb=2.45526878e-01
+ PASS boundary - 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary exact: x=7.50000000e-01, y=-2.50000000e-01, theta=1.57080078e+00, theta_fixed=1.57080078e+00
+ PASS boundary exact x: expected=2.49996659e-01, actual=2.50000000e-01, abs_error=3.34084381e-06, err_lsb=1.36840962e-02
+ PASS boundary exact y: expected=7.50001114e-01, actual=7.50000000e-01, abs_error=1.11360633e-06, err_lsb=4.56133155e-03
+ PASS boundary exact residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary + 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=1.57104492e+00, theta_fixed=1.57104492e+00
+ PASS boundary + 1 LSB x: expected=2.49813546e-01, actual=2.49755859e-01, abs_error=5.76865919e-05, err_lsb=2.36284280e-01
+ PASS boundary + 1 LSB y: expected=7.50062126e-01, actual=7.50000000e-01, abs_error=6.21255946e-05, err_lsb=2.54466435e-01
+ PASS boundary + 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary - 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=-3.14184570e+00, theta_fixed=-3.14184570e+00
+ PASS boundary - 1 LSB x: expected=-7.49936714e-01, actual=-7.50000000e-01, abs_error=6.32863959e-05, err_lsb=2.59221078e-01
+ PASS boundary - 1 LSB y: expected=2.50189779e-01, actual=2.50244141e-01, abs_error=5.43614799e-05, err_lsb=2.22664622e-01
+ PASS boundary - 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary exact: x=7.50000000e-01, y=-2.50000000e-01, theta=-3.14160156e+00, theta_fixed=-3.14160156e+00
+ PASS boundary exact x: expected=-7.49997773e-01, actual=-7.50000000e-01, abs_error=2.22725731e-06, err_lsb=9.12284596e-03
+ PASS boundary exact y: expected=2.50006682e-01, actual=2.50000000e-01, abs_error=6.68167273e-06, err_lsb=2.73681315e-02
+ PASS boundary exact residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS boundary + 1 LSB x: expected=-7.50058787e-01, actual=-7.50000000e-01, abs_error=5.87871779e-05, err_lsb=2.40792281e-01
+ PASS boundary + 1 LSB y: expected=2.49823569e-01, actual=2.49755859e-01, abs_error=6.77099238e-05, err_lsb=2.77339848e-01
+ PASS boundary + 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary - 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=3.14135742e+00, theta_fixed=3.14135742e+00
+ PASS boundary - 1 LSB x: expected=-7.49941171e-01, actual=-7.50000000e-01, abs_error=5.88286784e-05, err_lsb=2.40962267e-01
+ PASS boundary - 1 LSB y: expected=2.50176417e-01, actual=2.50244141e-01, abs_error=6.77237573e-05, err_lsb=2.77396510e-01
+ PASS boundary - 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary exact: x=7.50000000e-01, y=-2.50000000e-01, theta=3.14160156e+00, theta_fixed=3.14160156e+00
+ PASS boundary exact x: expected=-7.50002227e-01, actual=-7.50000000e-01, abs_error=2.22719779e-06, err_lsb=9.12260214e-03
+ PASS boundary exact y: expected=2.49993318e-01, actual=2.50000000e-01, abs_error=6.68169258e-06, err_lsb=2.73682128e-02
+ PASS boundary exact residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT boundary + 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=3.14184570e+00, theta_fixed=3.14184570e+00
+ PASS boundary + 1 LSB x: expected=-7.50063238e-01, actual=-7.50000000e-01, abs_error=6.32383704e-05, err_lsb=2.59024365e-01
+ PASS boundary + 1 LSB y: expected=2.49810205e-01, actual=2.49755859e-01, abs_error=5.43454714e-05, err_lsb=2.22599051e-01
+ PASS boundary + 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT -2pi + 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=-6.28295898e+00, theta_fixed=-6.28295898e+00
+ PASS -2pi + 1 LSB x: expected=7.50056561e-01, actual=7.50000000e-01, abs_error=5.65614924e-05, err_lsb=2.31675873e-01
+ PASS -2pi + 1 LSB y: expected=-2.49830251e-01, actual=-2.49755859e-01, abs_error=7.43921203e-05, err_lsb=3.04710125e-01
+ PASS -2pi + 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT -2pi endpoint: x=7.50000000e-01, y=-2.50000000e-01, theta=-6.28320312e+00, theta_fixed=-6.28320312e+00
+ PASS -2pi endpoint x: expected=7.49995545e-01, actual=7.50000000e-01, abs_error=4.45457416e-06, err_lsb=1.82459357e-02
+ PASS -2pi endpoint y: expected=-2.50013363e-01, actual=-2.50000000e-01, abs_error=1.33633256e-05, err_lsb=5.47361818e-02
+ PASS -2pi endpoint residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT +2pi endpoint: x=7.50000000e-01, y=-2.50000000e-01, theta=6.28320312e+00, theta_fixed=6.28320312e+00
+ PASS +2pi endpoint x: expected=7.50004454e-01, actual=7.50000000e-01, abs_error=4.45433605e-06, err_lsb=1.82449605e-02
+ PASS +2pi endpoint y: expected=-2.49986637e-01, actual=-2.50000000e-01, abs_error=1.33634050e-05, err_lsb=5.47365069e-02
+ PASS +2pi endpoint residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT +2pi - 1 LSB: x=7.50000000e-01, y=-2.50000000e-01, theta=6.28295898e+00, theta_fixed=6.28295898e+00
+ PASS +2pi - 1 LSB x: expected=7.49943400e-01, actual=7.50000000e-01, abs_error=5.65999089e-05, err_lsb=2.31833227e-01
+ PASS +2pi - 1 LSB y: expected=-2.50169736e-01, actual=-2.50244141e-01, abs_error=7.44049258e-05, err_lsb=3.04762576e-01
+ PASS +2pi - 1 LSB residual z: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS sincos cosine: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS sincos sine: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS sincos cosine: expected=8.65983968e-01, actual=8.65966797e-01, abs_error=1.71714228e-05, err_lsb=7.03341478e-02
+ PASS sincos sine: expected=5.00071762e-01, actual=5.00000000e-01, abs_error=7.17615015e-05, err_lsb=2.93935110e-01
+ PASS sincos cosine: expected=-4.45445510e-06, actual=0.00000000e+00, abs_error=4.45445510e-06, err_lsb=1.82454481e-02
+ PASS sincos sine: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=9.92117499e-12, err_lsb=4.06371328e-08
+ PASS sincos cosine: expected=-1.00000000e+00, actual=-1.00000000e+00, abs_error=3.96843669e-11, err_lsb=1.62547167e-07
+ PASS sincos sine: expected=-8.90891021e-06, actual=0.00000000e+00, abs_error=8.90891021e-06, err_lsb=3.64908962e-02
+ PASS sincos cosine: expected=5.00067904e-01, actual=5.00000000e-01, abs_error=6.79040098e-05, err_lsb=2.78134824e-01
+ PASS sincos sine: expected=-8.65986196e-01, actual=-8.65966797e-01, abs_error=1.93989614e-05, err_lsb=7.94581460e-02
+ INPUT vector QI: x=1.00000000e+00, y=1.00000000e+00, x_fixed=1.00000000e+00, y_fixed=1.00000000e+00
+ PASS vector QI radius: expected=1.41421356e+00, actual=1.41430664e+00, abs_error=9.30782519e-05, err_lsb=3.81248520e-01
+ PASS vector QI angle: expected=7.85398163e-01, actual=7.85400391e-01, abs_error=2.22722755e-06, err_lsb=9.12272405e-03
+ PASS vector QI residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector QII: x=-1.00000000e+00, y=1.00000000e+00, x_fixed=-1.00000000e+00, y_fixed=1.00000000e+00
+ PASS vector QII radius: expected=1.41421356e+00, actual=1.41430664e+00, abs_error=9.30782519e-05, err_lsb=3.81248520e-01
+ PASS vector QII angle: expected=2.35619449e+00, actual=2.35620117e+00, abs_error=6.68168266e-06, err_lsb=2.73681722e-02
+ PASS vector QII residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector QIII: x=-1.00000000e+00, y=-1.00000000e+00, x_fixed=-1.00000000e+00, y_fixed=-1.00000000e+00
+ PASS vector QIII angle: expected=-2.35619449e+00, actual=-2.35620117e+00, abs_error=6.68168266e-06, err_lsb=2.73681722e-02
+ PASS vector QIII residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector QIV: x=1.00000000e+00, y=-1.00000000e+00, x_fixed=1.00000000e+00, y_fixed=-1.00000000e+00
+ PASS vector QIV radius: expected=1.41421356e+00, actual=1.41430664e+00, abs_error=9.30782519e-05, err_lsb=3.81248520e-01
+ PASS vector QIV angle: expected=-7.85398163e-01, actual=-7.85400391e-01, abs_error=2.22722755e-06, err_lsb=9.12272405e-03
+ PASS vector QIV residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector 2- norm: x=1.20000000e+00, y=1.60000000e+00, x_fixed=1.19995117e+00, y_fixed=1.60009766e+00
+ PASS vector 2- norm radius: expected=2.00004883e+00, actual=2.00000000e+00, abs_error=4.88305091e-05, err_lsb=2.00009765e-01
+ PASS vector 2- norm angle: expected=9.27344045e-01, actual=9.27246094e-01, abs_error=9.79511845e-05, err_lsb=4.01208052e-01
+ PASS vector 2- norm residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector positive y axis: x=0.00000000e+00, y=1.00000000e+00, x_fixed=0.00000000e+00, y_fixed=1.00000000e+00
+ PASS vector positive y axis radius: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS vector positive y axis angle: expected=1.57079633e+00, actual=1.57080078e+00, abs_error=4.45445510e-06, err_lsb=1.82454481e-02
+ PASS vector positive y axis residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector negative y axis: x=0.00000000e+00, y=-1.00000000e+00, x_fixed=0.00000000e+00, y_fixed=-1.00000000e+00
+ PASS vector negative y axis radius: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS vector negative y axis angle: expected=-1.57079633e+00, actual=-1.57080078e+00, abs_error=4.45445510e-06, err_lsb=1.82454481e-02
+ PASS vector negative y axis residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector positive x axis: x=1.00000000e+00, y=0.00000000e+00, x_fixed=1.00000000e+00, y_fixed=0.00000000e+00
+ PASS vector positive x axis radius: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS vector positive x axis angle: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS vector positive x axis residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT vector negative x axis: x=-1.00000000e+00, y=0.00000000e+00, x_fixed=-1.00000000e+00, y_fixed=0.00000000e+00
+ PASS vector negative x axis radius: expected=1.00000000e+00, actual=1.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS vector negative x axis angle: expected=3.14159265e+00, actual=3.14160156e+00, abs_error=8.90891021e-06, err_lsb=3.64908962e-02
+ PASS vector negative x axis residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT zero vector: x=0.00000000e+00, y=0.00000000e+00, x_fixed=0.00000000e+00, y_fixed=0.00000000e+00
+ PASS zero vector radius: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS zero vector angle: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ INPUT near +x, y=+1 LSB: x=1.00000000e+00, y=2.44140625e-04, x_fixed=1.00000000e+00, y_fixed=2.44140625e-04
+ PASS near +x, y=+1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near +x, y=+1 LSB angle: expected=2.44140620e-04, actual=2.44140625e-04, abs_error=4.85063823e-12, err_lsb=1.98682142e-08
+ PASS near +x, y=+1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near +x, y positive: actual=2.44140625e-04 > boundary=0.00000000e+00
+ INPUT near +x, y=-1 LSB: x=1.00000000e+00, y=-2.44140625e-04, x_fixed=1.00000000e+00, y_fixed=-2.44140625e-04
+ PASS near +x, y=-1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near +x, y=-1 LSB angle: expected=-2.44140620e-04, actual=-2.44140625e-04, abs_error=4.85063823e-12, err_lsb=1.98682142e-08
+ PASS near +x, y=-1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near +x, y negative: actual=-2.44140625e-04 < boundary=0.00000000e+00
+ INPUT near -x, y=+1 LSB: x=-1.00000000e+00, y=2.44140625e-04, x_fixed=-1.00000000e+00, y_fixed=2.44140625e-04
+ PASS near -x, y=+1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near -x, y=+1 LSB angle: expected=3.14134851e+00, actual=3.14135742e+00, abs_error=8.90890536e-06, err_lsb=3.64908763e-02
+ PASS near -x, y=+1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near -x, y positive: actual=3.14135742e+00 > boundary=0.00000000e+00
+ INPUT near -x, y=-1 LSB: x=-1.00000000e+00, y=-2.44140625e-04, x_fixed=-1.00000000e+00, y_fixed=-2.44140625e-04
+ PASS near -x, y=-1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near -x, y=-1 LSB angle: expected=-3.14134851e+00, actual=-3.14135742e+00, abs_error=8.90890536e-06, err_lsb=3.64908763e-02
+ PASS near -x, y=-1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near -x, y negative: actual=-3.14135742e+00 < boundary=0.00000000e+00
+ INPUT near +y, x=+1 LSB: x=2.44140625e-04, y=1.00000000e+00, x_fixed=2.44140625e-04, y_fixed=1.00000000e+00
+ PASS near +y, x=+1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near +y, x=+1 LSB angle: expected=1.57055219e+00, actual=1.57055664e+00, abs_error=4.45445025e-06, err_lsb=1.82454282e-02
+ PASS near +y, x=+1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near +y, x positive: actual=1.57055664e+00 < boundary=1.57080078e+00
+ INPUT near +y, x=-1 LSB: x=-2.44140625e-04, y=1.00000000e+00, x_fixed=-2.44140625e-04, y_fixed=1.00000000e+00
+ PASS near +y, x=-1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near +y, x=-1 LSB angle: expected=1.57104047e+00, actual=1.57104492e+00, abs_error=4.45445995e-06, err_lsb=1.82454680e-02
+ PASS near +y, x=-1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near +y, x negative: actual=1.57104492e+00 > boundary=1.57080078e+00
+ INPUT near -y, x=+1 LSB: x=2.44140625e-04, y=-1.00000000e+00, x_fixed=2.44140625e-04, y_fixed=-1.00000000e+00
+ PASS near -y, x=+1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near -y, x=+1 LSB angle: expected=-1.57055219e+00, actual=-1.57055664e+00, abs_error=4.45445025e-06, err_lsb=1.82454282e-02
+ PASS near -y, x=+1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near -y, x positive: actual=-1.57055664e+00 > boundary=-1.57080078e+00
+ INPUT near -y, x=-1 LSB: x=-2.44140625e-04, y=-1.00000000e+00, x_fixed=-2.44140625e-04, y_fixed=-1.00000000e+00
+ PASS near -y, x=-1 LSB radius: expected=1.00000003e+00, actual=1.00000000e+00, abs_error=2.98023219e-08, err_lsb=1.22070311e-04
+ PASS near -y, x=-1 LSB angle: expected=-1.57104047e+00, actual=-1.57104492e+00, abs_error=4.45445995e-06, err_lsb=1.82454680e-02
+ PASS near -y, x=-1 LSB residual y: expected=0.00000000e+00, actual=0.00000000e+00, abs_error=0.00000000e+00, err_lsb=0.00000000e+00
+ PASS near -y, x negative: actual=-1.57104492e+00 < boundary=-1.57080078e+00
+ ACCURACY SUMMARY: checks=148, max_err=4.01208052e-01 LSB (9.79511845e-05), mean_err=8.19917078e-02 LSB (2.00175068e-05)
+ ALL CHECKS PASSED (0 failures)
+ INFO: [SIM 211-200] Analyzing trace data
+ WARNING: [SIM 211-207] Code Analyzer does not display the impact of the pipeline pragma in dataflow regions (C:\elec522\ss665\Project4\cordic_11_fixed\hls_component:0:0)
+ WARNING: [SIM 211-203] Code Analyzer does not display the impact of the unroll pragma for tasks (C:\elec522\ss665\Project4\cordic_11_fixed\fpga_hls\cordic_fixed.cpp:162:1)
+ INFO: [SIM 211-210] Code Analyzer finished
+ INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 1 seconds. Total elapsed time: 21.426 seconds; peak allocated memory: 263.699 MB.
+ INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 25s
+ C-simulation finished successfully

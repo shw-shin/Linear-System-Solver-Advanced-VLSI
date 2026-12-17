@@ -1,0 +1,58 @@
+dict_keys(['p6_backsub_0', 'p6_matvec_0', 'p6_qrd_0', 'zynq_ultra_ps_e_0'])
+Python 3.10.4  PYNQ 3.1  perf_counter resolution 1e-09 s
+
+Buffers: A 0x78182000  b 0x7818c000  QT 0x7818e000  R 0x7819a000  y 0x7819c000  x 0x7819e000  (cacheable True)
+Register readback / idle self-test: PASS
+
+=== ELEC 522 Project 6, item 5: PYNQ, float on ARM, PL accelerator conv_mode 1 (PL conversion) ===
+reps = 1000
+
+Dataset 1: official fraction sample
+    MATLAB x  = [  0.803354  -0.379573   0.295732   0.131098]
+    SW x      = [  0.803354  -0.379573   0.295732   0.131098]
+      max|x - x_matlab| = 2.220e-16 (0.0000 LSB)  ||Ax-b|| = 1.600e-16
+      SW time us: first 285.241  min 239.370  avg 233.083
+    PL R diag = [  0.974609   0.762451   0.380615  -0.231689]
+    PL y      = [  0.902832  -0.063477   0.172852  -0.030273]
+    PL x      = [  0.803223  -0.379883   0.296875   0.130615]
+      max|x - x_matlab| = 1.143e-03 (4.68 LSB)  ||Ax-b|| = 3.470e-04  max|x_PL - x_SW| = 4.68 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 1051.260  min 693.660  avg 684.432
+      PL stages avg us: pack+flush 253.195 QRD 108.460 mat-vec 97.658 back-sub 106.300 inval+unpack 134.994
+      speedup SW/PL (avg) = 0.34
+
+Dataset 2: Linear1.m integer system scaled by 1/4
+    MATLAB x  = [  0.196610   1.332203   0.755932  -0.850847]
+    SW x      = [  0.196610   1.332203   0.755932  -0.850847]
+      max|x - x_matlab| = 4.441e-16 (0.0000 LSB)  ||Ax-b|| = 1.018e-15
+      SW time us: first 270.300  min 234.810  avg 235.903
+    PL R diag = [  4.623291   2.600342   1.738281   0.330566]
+    PL y      = [  2.135986   2.406250   1.034912  -0.281738]
+    PL x      = [  0.197266   1.333008   0.756348  -0.852295]
+      max|x - x_matlab| = 1.447e-03 (5.93 LSB)  ||Ax-b|| = 7.816e-04  max|x_PL - x_SW| = 5.93 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 1015.170  min 681.510  avg 691.190
+      PL stages avg us: pack+flush 250.639 QRD 104.209 mat-vec 93.786 back-sub 102.312 inval+unpack 133.810
+      speedup SW/PL (avg) = 0.34
+
+Dataset 3: P5 mixed-sign matrix, b = A*x_true
+    MATLAB x  = [  0.500000  -0.250000   0.750000  -1.000000]
+    SW x      = [  0.500000  -0.250000   0.750000  -1.000000]
+      max|x - x_matlab| = 2.220e-16 (0.0000 LSB)  ||Ax-b|| = 2.289e-16
+      SW time us: first 269.520  min 233.850  avg 235.101
+    PL R diag = [  2.091553   1.791260   1.753662   1.519775]
+    PL y      = [  0.904053  -0.452881   0.265625  -1.519775]
+    PL x      = [  0.500244  -0.250000   0.750000  -1.000000]
+      max|x - x_matlab| = 2.441e-04 (1.00 LSB)  ||Ax-b|| = 5.107e-04  max|x_PL - x_SW| = 1.00 LSB
+      back-sub status 0, repeat mismatches 0/1000, x on Q4.12 grid yes, same bits as bare-metal PL x yes  -> PASS
+      PL time us: first 994.260  min 681.721  avg 690.661
+      PL stages avg us: pack+flush 251.284 QRD 104.227 mat-vec 94.193 back-sub 102.458 inval+unpack 133.918
+      speedup SW/PL (avg) = 0.34
+
+=== Summary: avg us per solve (PYNQ, float on ARM, conv_mode 1) ===
+  SW only float (Python)  total (3 datasets) 704.087
+  PL accelerated          total (3 datasets) 2066.283  (min-based 2056.891)
+  PL stage totals: pack+flush 755.118 QRD 316.896 mat-vec 285.637 back-sub 311.071 inval+unpack 402.722
+  speedup SW/PL (total) = 0.34
+  RESULT: ALL PASS (failures 0)
+=== done ===

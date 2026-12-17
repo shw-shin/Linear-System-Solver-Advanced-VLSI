@@ -1,0 +1,224 @@
+Opened with baud rate: 115200
+Zynq MP First Stage Boot Loader 
+Release 2024.2   Oct 14 2026  -  18:53:20
+PMU-FW is not running, certain applications may not be supported.
+
+========================================
+TEST 1: MATRIX-MATRIX MODE
+========================================
+ARM Matrix-Matrix Result1:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+
+Running FPGA in matrix-matrix mode...
+Serial[0] = 12
+Serial[1] = 5
+Serial[2] = 12
+Serial[3] = 18
+Serial[4] = 46
+Serial[5] = 36
+Serial[6] = 13
+Serial[7] = 28
+Serial[8] = 44
+Serial[9] = 21
+Serial[10] = 60
+Serial[11] = 74
+Serial[12] = 102
+Serial[13] = 84
+Serial[14] = 29
+Serial[15] = 60
+
+FPGA Matrix-Matrix Result1:
+FPGA Output Matrix:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+PASS: ARM and FPGA results match.
+
+========================================
+TEST 2: MATRIX-MATRIX MODE
+========================================
+ARM Matrix-Matrix Result2:
+7 5 4 8 
+2 8 5 5 
+7 11 4 4 
+4 10 9 7 
+
+Running FPGA in matrix-matrix mode...
+Serial[0] = 7
+Serial[1] = 5
+Serial[2] = 4
+Serial[3] = 8
+Serial[4] = 5
+Serial[5] = 5
+Serial[6] = 8
+Serial[7] = 2
+Serial[8] = 7
+Serial[9] = 11
+Serial[10] = 4
+Serial[11] = 4
+Serial[12] = 7
+Serial[13] = 9
+Serial[14] = 10
+Serial[15] = 4
+
+FPGA Matrix-Matrix Result2:
+FPGA Output Matrix:
+7 5 4 8 
+2 8 5 5 
+7 11 4 4 
+4 10 9 7 
+PASS: ARM and FPGA results match.
+
+========================================
+TEST 3: MATRIX-VECTOR MODE
+========================================
+ARM Matrix-Vector Expected Result1:
+30 0 0 0 
+70 0 0 0 
+110 0 0 0 
+150 0 0 0 
+
+Running FPGA in matrix-vector mode...
+Serial[0] = 30
+Serial[1] = 0
+Serial[2] = 0
+Serial[3] = 0
+Serial[4] = 0
+Serial[5] = 0
+Serial[6] = 0
+Serial[7] = 70
+Serial[8] = 110
+Serial[9] = 0
+Serial[10] = 0
+Serial[11] = 0
+Serial[12] = 0
+Serial[13] = 0
+Serial[14] = 0
+Serial[15] = 150
+
+FPGA Matrix-Vector Result1:
+FPGA Output Matrix:
+30 0 0 0 
+70 0 0 0 
+110 0 0 0 
+150 0 0 0 
+PASS: ARM and FPGA results match.
+
+========================================
+TEST 4: MATRIX-VECTOR MODE
+========================================
+ARM Matrix-Vector Expected Result2:
+20 0 0 0 
+60 0 0 0 
+100 0 0 0 
+140 0 0 0 
+
+Running FPGA in matrix-vector mode...
+Serial[0] = 20
+Serial[1] = 0
+Serial[2] = 0
+Serial[3] = 0
+Serial[4] = 0
+Serial[5] = 0
+Serial[6] = 0
+Serial[7] = 60
+Serial[8] = 100
+Serial[9] = 0
+Serial[10] = 0
+Serial[11] = 0
+Serial[12] = 0
+Serial[13] = 0
+Serial[14] = 0
+Serial[15] = 140
+
+FPGA Matrix-Vector Result2:
+FPGA Output Matrix:
+20 0 0 0 
+60 0 0 0 
+100 0 0 0 
+140 0 0 0 
+PASS: ARM and FPGA results match.
+
+========================================
+TEST 5: TWO-MATRIX PIPELINE
+========================================
+ARM Pipeline Result 1:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+
+ARM Pipeline Result 2:
+7 5 4 8 
+2 8 5 5 
+7 11 4 4 
+4 10 9 7 
+
+Running FPGA two-matrix pipeline...
+Pipeline 1 Serial[0] = 12
+Pipeline 1 Serial[1] = 5
+Pipeline 1 Serial[2] = 12
+Pipeline 1 Serial[3] = 18
+Pipeline 1 Serial[4] = 46
+Pipeline 1 Serial[5] = 36
+Pipeline 1 Serial[6] = 13
+Pipeline 1 Serial[7] = 28
+Pipeline 1 Serial[8] = 44
+Pipeline 1 Serial[9] = 21
+Pipeline 1 Serial[10] = 60
+Pipeline 1 Serial[11] = 74
+Pipeline 1 Serial[12] = 102
+Pipeline 1 Serial[13] = 84
+Pipeline 1 Serial[14] = 29
+Pipeline 1 Serial[15] = 60
+Pipeline 2 Serial[0] = 7
+Pipeline 2 Serial[1] = 5
+Pipeline 2 Serial[2] = 4
+Pipeline 2 Serial[3] = 8
+Pipeline 2 Serial[4] = 5
+Pipeline 2 Serial[5] = 5
+Pipeline 2 Serial[6] = 8
+Pipeline 2 Serial[7] = 2
+Pipeline 2 Serial[8] = 7
+Pipeline 2 Serial[9] = 11
+Pipeline 2 Serial[10] = 4
+Pipeline 2 Serial[11] = 4
+Pipeline 2 Serial[12] = 7
+Pipeline 2 Serial[13] = 9
+Pipeline 2 Serial[14] = 10
+Pipeline 2 Serial[15] = 4
+
+FPGA Pipeline Result 1:
+FPGA Output Matrix:
+12 5 12 18 
+28 13 36 46 
+44 21 60 74 
+60 29 84 102 
+
+FPGA Pipeline Result 2:
+FPGA Output Matrix:
+7 5 4 8 
+2 8 5 5 
+7 11 4 4 
+4 10 9 7 
+
+Comparing Pipeline Result 1...
+PASS: ARM and FPGA results match.
+
+Comparing Pipeline Result 2...
+PASS: ARM and FPGA results match.
+
+========================================
+FINAL TEST SUMMARY
+========================================
+Matrix-Matrix1: PASS
+Matrix-Matrix2: PASS
+Matrix-Vector1: PASS
+Matrix-Vector2: PASS
+Pipeline Result 1: PASS
+Pipeline Result 2: PASS
+ALL FPGA TESTS PASSED.

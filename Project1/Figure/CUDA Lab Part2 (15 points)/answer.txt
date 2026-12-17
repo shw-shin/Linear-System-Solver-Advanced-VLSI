@@ -1,0 +1,36 @@
+a. Add this file Proj1_kernel.cu to a new CUDA project in Visual Studio 2026. Follow the procedure in the demo and example from class on Canvas at Files / CAD_Tool_Documentation / Visual_Studio_CUDA_start.pdf 
+b. With the defaults of arraySize = 10 on line 33, threads = size on line 88 and blocks = 1 on line 93, “Build / Build Solution.” There should be no CUDA errors. Ignore the single error in the CUDA syntax that Visual Studio intellisense does not understand.
+
+1. Then “Debug / Start without Debugging” to execute the program. Save a screenshot of the result window and upload with your solution to Canvas. Create a table of performance results that you will also upload to Canvas. Record for this case and the cases below: Performance in Mops/s, Time, Size, Threads, Blocks, and Total Threads. 
+
+2. Modify the code to increase the arraySize of 10 on line 33 in multiple steps of 100, 200, 500, 750, 1000, and 1250. After each step change of arraySize then Build again, Debug again, and record performance results in your table. 
+
+3. What happens at arraySize = 1250 with the original threads and blocks value? Explain. 
+At arraySize = 1250, the original configuration sets threads = size = 1250 and blocks = 1. This attempts to launch one CUDA block containing 1,250 threads. However, the maximum supported number of threads per block is 1,024. Therefore, the kernel launch is invalid and CUDA reports invalid argument. The problem can be corrected by distributing the work across multiple blocks, such as 625 threads per block and 2 blocks.
+
+4. Further increase the arraySize to 1500, 2000, 5000, 10000, 25000. 
+5. Also save a screenshot of the Debug results for arraySize = 25000. 
+6. Note that you will need to change the threads and blocks sizes for the larger values. 
+
+7. With the minimum threads and blocks sizes appropriate for arraySize = 25000, increase the arraySize to 64000. What are the values of the final two values of c ? Explain. How would you fix this problem and add your (correct) data to the table. 
+With arraySize = 64000, but with the previous configuration of 1,000 threads per block and 25 blocks, only 25,000 CUDA threads are launched. Consequently, only the first 25,000 elements of c are calculated. The final two elements are never written by the kernel and remain at their initialized values:
+
+c[63998] = 0 and c[63999] = 0.
+
+The problem is fixed by increasing the number of blocks to 64:
+
+threads = 1000, blocks = 64, and total threads = 64000.
+
+The correct final two values are:
+
+c[63998] = 703989 and c[63999] = 704000.
+
+8. From the data in your table of the various experiments from arraySize of 10 to 64000, what is the percent increase in performance, time, and size. Explain the causes and trends. (Analyze your table for the percentage increase in 
+performance, time, and size)
+From an array size of 10 to 64,000, the problem size increased by 639,900%, or by a factor of 6,400. Over the same range, measured performance increased from 0.1072 Mops/s to 388.4250 Mops/s, an increase of approximately 362,236.8%. Execution time increased from 0.0932 ms to 0.1648 ms, an increase of approximately 76.8%.
+
+The execution time did not increase in direct proportion to the array size because the vector elements were processed concurrently by CUDA threads. For very small arrays, only a small fraction of the GPU is utilized, while fixed costs such as kernel-launch overhead and timing overhead dominate the measurement. As the array size increases, more threads and blocks become available, improving GPU utilization and amortizing the fixed overhead across more operations. This causes the measured throughput in Mops/s to increase rapidly.
+
+At larger sizes, execution time begins to increase because the GPU must schedule more blocks and perform more global-memory accesses. Vector addition also has relatively little computation per memory access, so its performance eventually becomes limited primarily by memory traffic rather than arithmetic capability. Since each kernel was measured with only one iteration, the results also contain run-to-run variation caused by GPU initialization, operating-system scheduling, clock behavior, and timer resolution.
+
+9. Upload your final Proj1_kernel.cu file to Canvas after your final changes.

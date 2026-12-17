@@ -1,0 +1,3 @@
+Maximum threads/block is 1024. Increase block size and reduce threads/block.
+
+addKernel launch failed: invalid argument
